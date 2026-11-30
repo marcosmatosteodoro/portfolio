@@ -6,213 +6,377 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Teacher Pureza</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800;1,900&display=swap">
 <style>
-/* VOICE occasion: an online English tutor's own website, made to bring in students
-   IDEA the brand's coloured "T" as a door that opens onto conversations: speech bubbles in English around it
-   PICTURE a big four-colour T (red, orange, blue, purple) with floating speech bubbles on navy
-   COLOUR navy #142257, red #e8423f, orange #f6941f, blue #1e88e5, purple #7e45b5, paper #fbf8f3
-   TYPE Bricolage Grotesque display + Inter text
-   LAYOUT laptop: title and CTA left, T picture right on navy; phone: title, picture, button stacked */
-:root{color-scheme:light dark;--bg:light-dark(#fbf8f3,#0d1430);--ink:light-dark(#142257,#eef0fa);--soft:light-dark(#f1ede5,#141d42);--card:light-dark(#ffffff,#18224c);--line:light-dark(#e3ddd1,#27326a);--muted:light-dark(#4d5578,#b4bad6);--navy:#142257;--red:#e8423f;--orange:#f6941f;--blue:#1e88e5;--purple:#7e45b5;--wa:#25d366}
+/* VOICE occasion: an online English tutor's own website, made to sell his class plans
+   IDEA his Instagram identity: white page with a faint pattern of the swirl "T" logo, royal blue panels, yellow buttons, heavy italic titles
+   PICTURE his own caricature (glasses, headset, blue polo, hands together) redrawn in SVG
+   COLOUR royal #1747c4, navy #0c2878, yellow #ffc72c, Teacher orange #f39200, Pureza blue #1f5fbf, discount red #e0262d
+   TYPE Baloo 2 for the wordmark, Poppins (900 italic for titles) for everything else
+   LAYOUT laptop: copy left, caricature right; plans 3 + 2 centred; phone: everything stacked, floating WhatsApp button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1433);--ink:light-dark(#0f1f4d,#eef2ff);--muted:light-dark(#4a5785,#b3bde0);--soft:light-dark(#f2f5ff,#0e1a40);--card:light-dark(#ffffff,#111d47);--line:light-dark(#dde4f7,#24336b);--pat:.12;--royal:#1747c4;--navy:#0c2878;--yellow:#ffc72c;--orange:#f39200;--pureza:light-dark(#1f5fbf,#6aa5ff);--red:#e0262d;--wa:#25d366}
 :root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=dark]{color-scheme:dark;--pat:.05}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pat:.05}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;margin:0;overflow-x:clip}
 a{color:inherit}
-.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(44px,6vw,84px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1180px;margin:0 auto}
-.disp{font-family:"Bricolage Grotesque",Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));background:var(--navy);color:#fff}
-.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:20px}
-.logo svg{width:34px;height:34px;flex:none}
-nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
-nav .links a{text-decoration:none;opacity:.85}
-nav .links a:hover{opacity:1;text-decoration:underline}
-.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:32px;align-items:center}
-.tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;margin-bottom:20px}
-.tag i{width:8px;height:8px;border-radius:50%;background:var(--orange)}
-.hero h1{font-size:clamp(44px,6.6vw,84px);line-height:1;margin:0 0 20px}
-.hero h1 span{background:linear-gradient(90deg,var(--red),var(--orange) 35%,var(--blue) 70%,#b78bea);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:0 0 28px;color:#dfe3f5}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s}
+.pat{position:relative;isolation:isolate}
+.pat::before{content:"";position:absolute;inset:0;z-index:-1;opacity:var(--pat);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cg fill='none' stroke-width='9'%3E%3Cg transform='translate(38 40)'%3E%3Ccircle r='17' stroke='%23e2245a' stroke-dasharray='27 80'/%3E%3Ccircle r='17' stroke='%231e9bd7' stroke-dasharray='27 80' stroke-dashoffset='-27'/%3E%3Ccircle r='17' stroke='%23fbc531' stroke-dasharray='27 80' stroke-dashoffset='-54'/%3E%3Ccircle r='17' stroke='%23f39200' stroke-dasharray='27 80' stroke-dashoffset='-80'/%3E%3C/g%3E%3Cg transform='translate(112 112)'%3E%3Ccircle r='17' stroke='%237b3fa6' stroke-dasharray='27 80'/%3E%3Ccircle r='17' stroke='%23fbc531' stroke-dasharray='27 80' stroke-dashoffset='-27'/%3E%3Ccircle r='17' stroke='%231e9bd7' stroke-dasharray='27 80' stroke-dashoffset='-54'/%3E%3Ccircle r='17' stroke='%23e2245a' stroke-dasharray='27 80' stroke-dashoffset='-80'/%3E%3C/g%3E%3C/g%3E%3Cg fill='%238e1b3d' font-family='Georgia,serif' font-weight='700' font-size='16' text-anchor='middle'%3E%3Ctext x='38' y='46'%3ET%3C/text%3E%3Ctext x='112' y='118'%3ET%3C/text%3E%3C/g%3E%3Ctext x='75' y='80' transform='rotate(-35 75 80)' font-family='sans-serif' font-size='10' fill='%23e2245a' text-anchor='middle'%3E@teacher.tpureza%3C/text%3E%3C/svg%3E") 0 0/150px 150px}
+.h{font-weight:900;font-style:italic;letter-spacing:-.01em;line-height:1.02}
+.topbar{background:var(--navy);color:#fff;font-size:13px;font-weight:500;padding-block:8px;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.topbar .wrap{display:flex;justify-content:center;gap:10px 28px;flex-wrap:wrap}
+.topbar span{display:inline-flex;align-items:center;gap:7px}
+.topbar svg{width:16px;height:16px;color:var(--yellow)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;line-height:1}
+.brand svg{width:48px;height:48px;flex:none}
+.brand b{display:block;font-family:"Baloo 2",Poppins,sans-serif;font-weight:800;font-size:25px;letter-spacing:-.01em}
+.brand b span:first-child{color:var(--orange)}.brand b span:last-child{color:var(--pureza)}
+.brand small{display:block;font-size:11px;font-weight:600;color:var(--pureza);margin-top:2px}
+nav .links{display:flex;align-items:center;gap:22px;font-size:15px;font-weight:600}
+nav .links a{text-decoration:none}
+nav .links a:not(.btn):hover{color:var(--royal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s;cursor:pointer;text-align:center;line-height:1.2}
 .btn:hover{transform:translateY(-2px)}
 .btn svg{width:22px;height:22px;flex:none}
-.btn.wa{background:var(--orange);color:#1a1300;box-shadow:0 6px 0 #b8650a}
-.btn.wa:hover{box-shadow:0 8px 0 #b8650a}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
-.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
-.fig{position:relative}
-.fig svg{display:block;width:100%;height:auto;max-height:480px}
-.bub{animation:bob 4s ease-in-out infinite}
-.bub.b2{animation-delay:-1.3s}.bub.b3{animation-delay:-2.6s}.bub.b4{animation-delay:-.7s}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.sec h2{font-size:clamp(32px,4.4vw,52px);line-height:1.05;margin:0 0 10px}
-.sec .lead{color:var(--muted);margin:0 0 32px;max-width:40em;font-size:17px}
-.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
-.ben{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;border-top:6px solid var(--c)}
-.ben b{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--c);color:#fff;margin-bottom:16px}
-.ben b svg{width:26px;height:26px}
-.ben h3{margin:0 0 6px;font-size:20px;line-height:1.25}
-.ben p{margin:0;color:var(--muted)}
-.how{background:var(--soft)}
-.how .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
-.levels{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.levels small{display:block;font-weight:700;margin-bottom:12px}
-.bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.bar span{height:12px;border-radius:6px}
-.bar span:nth-child(1){background:var(--red)}.bar span:nth-child(2){background:var(--orange)}.bar span:nth-child(3){background:var(--blue)}
-.bar+div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px;font-size:14px;color:var(--muted)}
-.feats{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.feats li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
-.feats i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--navy);color:#fff}
-:root:not([data-theme=light]) .feats i{background:var(--purple)}
-.feats i svg{width:22px;height:22px}
-.feats h3{margin:2px 0 2px;font-size:18px}
-.feats p{margin:0;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:s}
+.btn.y{background:var(--yellow);color:var(--navy);box-shadow:0 5px 0 #c98f00}
+.btn.y:hover{box-shadow:0 7px 0 #c98f00}
+.btn.y .arw{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;margin-left:-10px}
+.btn.y .arw svg{width:18px;height:18px}
+.btn.o{background:transparent;color:var(--royal);border-color:var(--royal)}
+:root:not([data-theme=light]) .btn.o{color:light-dark(var(--royal),#fff);border-color:light-dark(var(--royal),#fff)}
+.btn.sm{min-height:42px;font-size:15px;padding:0 18px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center}
+.kicker{display:inline-block;background:var(--royal);color:#fff;font-weight:700;font-size:14px;border-radius:8px;padding:6px 12px;margin-bottom:18px}
+.hero h1{font-size:clamp(46px,6.8vw,86px);margin:0 0 14px;color:var(--navy)}
+:root:not([data-theme=light]) .hero h1{color:light-dark(var(--navy),#fff)}
+.hero h1 em{color:var(--orange);display:inline-block}
+.hero .sub{font-size:clamp(18px,1.9vw,23px);font-weight:700;margin:0 0 18px;color:var(--royal)}
+:root:not([data-theme=light]) .hero .sub{color:light-dark(var(--royal),#8db4ff)}
+.hero p{font-size:17px;color:var(--muted);max-width:34em;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{display:inline-flex;align-items:center;gap:7px;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.chips li i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.fig{position:relative;max-width:500px;justify-self:center;width:100%}
+.fig svg{display:block;width:100%;height:auto}
+.bub{animation:bob 4s ease-in-out infinite}.bub.b2{animation-delay:-2s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.bens{background:var(--royal);color:#fff;padding-block:26px}
+.bens .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ben{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 18px 8px 8px;font-weight:700;line-height:1.3}
+.ben i{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:var(--navy);border:3px solid var(--yellow)}
+.ben i svg{width:26px;height:26px}
+.sec h2{font-size:clamp(34px,4.8vw,56px);margin:0 0 10px;color:var(--navy)}
+:root:not([data-theme=light]) .sec h2{color:light-dark(var(--navy),#fff)}
+.sec h2 em{color:var(--orange)}
+.sec .lead{color:var(--muted);margin:0 0 34px;max-width:42em;font-size:17px}
+.focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;border-bottom:6px solid var(--c)}
+.fc b{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--c);color:#fff;margin-bottom:16px}
+.fc b svg{width:30px;height:30px}
+.fc h3{margin:0 0 6px;font-size:22px;font-weight:800}
+.fc p{margin:0 0 16px;color:var(--muted)}
+.fc q{display:block;quotes:none;background:var(--soft);border-radius:12px;padding:10px 14px;font-weight:600;font-size:15px}
+.fc q span{color:var(--muted);font-weight:500}
+.plans-sec{background:var(--soft)}
+.plans{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.plan{flex:1 1 300px;max-width:372px;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 10px 30px rgba(12,40,120,.08)}
+.ph{background:linear-gradient(135deg,var(--royal),var(--navy));color:#fff;padding:22px 22px 18px;position:relative}
+.ph .lbl{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-style:italic;font-size:22px;line-height:1}
+.ph .lbl b{color:var(--yellow);font-size:30px}
+.ph .lbl svg{width:30px;height:24px}
+.ph h3{margin:4px 0 0;font-size:clamp(38px,3.6vw,46px);font-weight:900;font-style:italic;line-height:1;text-shadow:0 4px 0 rgba(0,0,0,.25);letter-spacing:-.01em}
+.ph p{margin:10px 0 0;font-weight:700;font-size:16px;line-height:1.3}
+.ph p em{color:var(--yellow);font-style:normal}
+.off{flex:none;width:84px;height:84px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-content:center;text-align:center;transform:rotate(-10deg);box-shadow:0 4px 0 rgba(0,0,0,.2);border:3px solid #fff}
+.off strong{font-size:30px;font-weight:900;font-style:italic;line-height:.9}
+.off small{font-size:10px;font-weight:800;text-transform:uppercase;line-height:1.1}
+.plan.a .off{background:var(--yellow);color:var(--navy)}
+.pb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:16px;flex:1}
+.pf{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.pf li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:center;font-weight:600;font-size:15px}
+.pf svg{width:24px;height:24px;color:var(--royal)}
+:root:not([data-theme=light]) .pf svg{color:light-dark(var(--royal),#8db4ff)}
+.price{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px dashed var(--line);padding-top:14px;margin-top:auto}
+.price>div{display:grid;gap:2px}
+.orig{font-size:14px;font-weight:600;color:var(--muted)}
+.orig s{font-weight:800;color:var(--ink);text-decoration:line-through 2px var(--red);margin-left:4px}
+.now{font-weight:900;font-style:italic;color:var(--navy);line-height:1}
+:root:not([data-theme=light]) .now{color:light-dark(var(--navy),#fff)}
+.now small{font-size:20px}.now strong{font-size:48px;letter-spacing:-.02em}.now span{font-size:20px}
+.save{background:var(--yellow);color:var(--navy);font-weight:800;font-style:italic;text-align:center;border-radius:12px;padding:8px 10px;font-size:15px}
+.plan .btn{width:100%}
+.plan.vip{border:2px solid #d9a521}
+.plan.vip .ph{background:linear-gradient(135deg,#0a1a4f,#13246a 60%,#0a1a4f)}
+.plan.vip h3{background:linear-gradient(180deg,#fff3b0,#ffc72c 45%,#d08b00);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 3px 0 rgba(0,0,0,.35))}
+.plans-note{text-align:center;color:var(--muted);margin:26px auto 0;max-width:46em;font-size:15px}
+.samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.smp{border-radius:20px;padding:24px;border:3px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#e2245a,#f39200,#1e9bd7,#7b3fa6) border-box}
+.smp .t{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:30px;color:#b3122a;letter-spacing:.02em;margin:0;line-height:1}
+:root:not([data-theme=light]) .smp .t{color:light-dark(#b3122a,#ff6b7d)}
+.smp .s{font-weight:700;font-size:14px;margin:4px 0 18px}
+.smp .big{display:block;font-weight:900;font-style:italic;font-size:clamp(30px,3.4vw,40px);color:var(--navy);line-height:1.1;text-align:center;background:var(--soft);border-radius:14px;padding:16px 12px}
+:root:not([data-theme=light]) .smp .big{color:light-dark(var(--navy),#fff)}
+.smp .big small{display:block;font-size:18px;color:var(--pureza);font-style:italic;font-weight:700;margin-top:4px}
+.smp .note{margin:14px 0 0;color:var(--muted);font-size:15px}
+.smp .note em{color:var(--pureza);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start}
-.step i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--c);color:#fff;font-style:normal;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:26px}
-.step h3{margin:8px 0 4px;font-size:19px}
+.step i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--royal);color:var(--yellow);font-style:italic;font-weight:900;font-size:26px}
+.step h3{margin:8px 0 4px;font-size:19px;font-weight:800}
 .step p{margin:0;color:var(--muted)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
 .card{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--card)}
 .card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}
-.card dt{font-weight:700}
+.card dt{font-weight:800}
 .card dd{margin:0}
-.cta{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;position:relative}
-.cta h2{font-size:clamp(32px,4.6vw,56px);line-height:1.05;margin:0;max-width:14em}
-.cta h2 span{color:var(--orange)}
-.stripe{position:absolute;left:0;right:0;bottom:0;height:8px;display:grid;grid-template-columns:repeat(4,1fr)}
-.stripe i:nth-child(1){background:var(--red)}.stripe i:nth-child(2){background:var(--orange)}.stripe i:nth-child(3){background:var(--blue)}.stripe i:nth-child(4){background:var(--purple)}
-footer{background:#0b1335;color:#aeb5d6;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:5;display:none;background:var(--wa);color:#08321a;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-@media(max-width:860px){.hero .wrap,.how .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.fig{max-width:440px;margin:0 auto;width:100%}.steps{grid-template-columns:minmax(0,1fr)}.float{display:inline-flex}nav .links{display:none}}
+.cta{background:linear-gradient(135deg,var(--royal),var(--navy));color:#fff;text-align:center;position:relative;overflow:hidden}
+.cta .k{font-size:clamp(40px,6vw,72px);margin:0;color:#fff;font-weight:900;font-style:italic;line-height:1}
+.cta .k span{color:var(--yellow)}
+.cta .w{font-family:"Baloo 2",Poppins,sans-serif;font-weight:800;font-size:clamp(24px,3vw,34px);margin:8px 0 26px}
+.cta .w b{color:var(--orange)}.cta .w i{font-style:normal;color:#8db4ff}
+.cta .tag{margin:22px 0 0;font-style:italic;font-weight:600;opacity:.85}
+footer{background:#071647;color:#b3bde0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:7;display:none;background:var(--wa);color:#063a1b;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(max-width:980px){.bens .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .wrap,.contact .wrap,.samples{grid-template-columns:minmax(0,1fr)}.fig{max-width:400px}.focus,.steps{grid-template-columns:minmax(0,1fr)}.float{display:inline-flex}nav .links a:not(.btn){display:none}}
+@media(max-width:560px){.bens .wrap{grid-template-columns:minmax(0,1fr)}nav .links{display:none}.brand b{font-size:22px}.topbar .wrap{gap:4px 16px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bub{animation:none}.btn{transition:none}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="t" viewBox="0 0 40 40"><rect x="2" y="4" width="17" height="11" rx="3" fill="#e8423f"/><rect x="21" y="4" width="17" height="11" rx="3" fill="#f6941f"/><rect x="14" y="17" width="12" height="9" rx="3" fill="#1e88e5"/><rect x="14" y="28" width="12" height="9" rx="3" fill="#7e45b5"/></symbol>
+  <defs><path id="pt" d="M0-47A47 47 0 0 1 46.3 8.2Q25-1 9.5-16.5Q-5-31 0-47Z"/></defs>
+  <symbol id="logo" viewBox="-50 -50 100 100">
+    <use href="#pt" fill="#e2245a"/>
+    <use href="#pt" fill="#1e9bd7" transform="rotate(90)"/>
+    <use href="#pt" fill="#7b3fa6" transform="rotate(135)" opacity=".55"/>
+    <use href="#pt" fill="#fbc531" transform="rotate(180)"/>
+    <use href="#pt" fill="#f39200" transform="rotate(270)"/>
+    <circle r="21" fill="#fff"/>
+    <path fill="#8e1b3d" d="M-14-13h28v8h-3l-1-3h-6v21l4 1v3h-16v-3l4-1v-21h-6l-1 3h-3z"/>
+  </symbol>
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/></g></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="bars" viewBox="0 0 24 24"><g fill="currentColor"><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="4" width="4" height="17" rx="1"/></g></symbol>
+  <symbol id="crown" viewBox="0 0 30 24"><path d="M2 8l7 6 6-12 6 12 7-6-3 14H5z" fill="#ffc72c" stroke="#c98f00" stroke-width="1.5" stroke-linejoin="round"/></symbol>
 </svg>
 
+<div class="topbar">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>Aulas online pelo Microsoft Teams</span>
+    <span><svg><use href="#wa"/></svg>Acompanhamento pelo WhatsApp</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S9 8 12 8c3 0 6-.5 6-1.5S14 4 12 8"/></svg>Materiais personalizados e gratuitos</span>
+  </div>
+</div>
+
 <nav>
-  <a class="logo disp" href="#topo"><svg aria-hidden="true"><use href="#t"/></svg>Teacher Pureza</a>
-  <div class="links"><a href="#beneficios">Benefícios</a><a href="#aulas">Como são as aulas</a><a href="#contato">Contato</a></div>
+  <a class="brand" href="#topo" aria-label="Teacher Pureza, início"><svg aria-hidden="true"><use href="#logo"/></svg><span><b><span>Teacher</span> <span>Pureza</span></b><small>English as a Foreign Language Tutor</small></span></a>
+  <div class="links"><a href="#foco">Aulas</a><a href="#planos">Planos</a><a href="#contato">Contato</a><a class="btn y sm" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener">Agendar aula</a></div>
 </nav>
 
-<header class="hero band" id="topo">
+<header class="hero band pat" id="topo">
   <div class="wrap">
     <div>
-      <div class="tag"><i></i>English as a Foreign Language Tutor</div>
-      <h1 class="disp">Aprenda inglês com <span>confiança</span></h1>
-      <p>Seu inglês abre portas para um mundo de oportunidades. Aulas online do básico ao avançado, com acompanhamento pelo WhatsApp e materiais personalizados e gratuitos.</p>
+      <span class="kicker">Aulas de inglês online do básico ao avançado</span>
+      <h1 class="h">Aprenda Inglês com <em>Confiança!</em></h1>
+      <p class="sub">Seu inglês abre portas para um mundo de oportunidades!</p>
+      <p>Aulas ao vivo pelo Microsoft Teams, acompanhamento pelo WhatsApp e materiais personalizados e gratuitos. Foco no que faz você falar de verdade:</p>
+      <ul class="chips">
+        <li style="--c:#e2245a"><i></i>Conversação</li>
+        <li style="--c:#f39200"><i></i>Pronúncia</li>
+        <li style="--c:#1e9bd7"><i></i>Vocabulário</li>
+      </ul>
       <div class="btns">
-        <a class="btn wa" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agende sua aula agora</a>
-        <a class="btn ghost" href="#aulas">Como são as aulas</a>
+        <a class="btn y" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener"><span class="arw"><svg><use href="#arrow"/></svg></span>Agende sua aula agora!</a>
+        <a class="btn o" href="#planos">Ver planos e valores</a>
       </div>
     </div>
     <div class="fig" aria-hidden="true">
-      <svg viewBox="0 0 520 460" xmlns="http://www.w3.org/2000/svg" font-family="Bricolage Grotesque, Inter, sans-serif" font-weight="800">
-        <g fill="#fff" opacity=".07"><circle cx="260" cy="240" r="200"/><circle cx="260" cy="240" r="140"/></g>
-        <rect x="110" y="96" width="146" height="92" rx="20" fill="#e8423f"/>
-        <rect x="264" y="96" width="146" height="92" rx="20" fill="#f6941f"/>
-        <rect x="212" y="196" width="96" height="100" rx="20" fill="#1e88e5"/>
-        <rect x="212" y="304" width="96" height="100" rx="20" fill="#7e45b5"/>
-        <g class="bub"><rect x="18" y="20" width="150" height="56" rx="18" fill="#fff"/><path d="M60 74l-6 20 22-18z" fill="#fff"/><text x="93" y="56" font-size="24" fill="#142257" text-anchor="middle">Hello!</text></g>
-        <g class="bub b2"><rect x="340" y="14" width="168" height="56" rx="18" fill="#fff"/><path d="M450 68l10 20-26-18z" fill="#fff"/><text x="424" y="50" font-size="20" fill="#142257" text-anchor="middle">Let's talk!</text></g>
-        <g class="bub b3"><rect x="10" y="246" width="186" height="56" rx="18" fill="#fff"/><path d="M180 270l24 6-24 14z" fill="#fff"/><text x="103" y="281" font-size="18" fill="#142257" text-anchor="middle">Where's my gate?</text></g>
-        <g class="bub b4"><rect x="326" y="300" width="184" height="56" rx="18" fill="#fff"/><path d="M340 318l-22 6 22 14z" fill="#fff"/><text x="418" y="335" font-size="18" fill="#142257" text-anchor="middle">I got the job! 🎉</text></g>
+      <svg viewBox="0 0 420 440" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="210" cy="228" r="178" fill="#ffe7a3"/>
+        <circle cx="210" cy="228" r="178" fill="none" stroke="#1747c4" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>
+        <rect x="290" y="96" width="26" height="26" rx="5" fill="#fbc531" transform="rotate(45 303 109)" opacity=".7"/>
+        <rect x="92" y="300" width="18" height="18" rx="4" fill="#1e9bd7" transform="rotate(45 101 309)" opacity=".6"/>
+        <!-- cabelo de trás -->
+        <path d="M122 212C116 128 160 86 212 86C266 86 306 128 300 212L304 300C290 312 270 312 260 302L258 240H164L162 302C150 312 128 312 116 300Z" fill="#2b211f"/>
+        <!-- pescoço -->
+        <path d="M186 268h48v52h-48z" fill="#e8ad88"/>
+        <!-- polo -->
+        <path d="M66 440C68 376 98 344 152 330L186 316L210 342L234 316L268 330C322 344 352 376 354 440Z" fill="#1f5fd1"/>
+        <path d="M186 316L210 342L190 364L166 326Z M234 316L210 342L230 364L254 326Z" fill="#164bb3"/>
+        <path d="M203 342h14v58h-14z" fill="#164bb3"/>
+        <circle cx="210" cy="358" r="3" fill="#cfe0ff"/><circle cx="210" cy="378" r="3" fill="#cfe0ff"/>
+        <g transform="translate(286 382) scale(.26)"><use href="#logo" x="-50" y="-50" width="100" height="100"/></g>
+        <!-- rosto -->
+        <ellipse cx="211" cy="196" rx="76" ry="90" fill="#f6cba8"/>
+        <path d="M150 250C168 286 196 292 211 292C226 292 254 286 272 250C260 272 236 282 211 282C186 282 162 272 150 250Z" fill="#e8ad88" opacity=".7"/>
+        <!-- franja e mechas -->
+        <path d="M136 182C128 116 168 96 214 96C262 96 292 124 286 184C276 150 252 132 222 130C204 148 176 158 146 160C141 167 138 174 136 182Z" fill="#2b211f"/>
+        <path d="M138 166C126 208 128 258 142 292L158 280C148 250 146 210 152 178Z M284 166C296 208 294 258 280 292L264 280C274 250 276 210 270 178Z" fill="#2b211f"/>
+        <!-- headset -->
+        <path d="M126 206C118 116 168 74 211 74C254 74 304 116 296 206" fill="none" stroke="#1b1c22" stroke-width="13" stroke-linecap="round"/>
+        <rect x="110" y="182" width="30" height="56" rx="13" fill="#1b1c22"/>
+        <rect x="282" y="182" width="30" height="56" rx="13" fill="#1b1c22"/>
+        <rect x="116" y="190" width="10" height="40" rx="5" fill="#3b3d46"/>
+        <path d="M128 232C134 272 158 290 182 288" fill="none" stroke="#1b1c22" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="185" cy="287" r="7" fill="#1b1c22"/>
+        <!-- sobrancelhas -->
+        <path d="M160 160Q178 150 196 158M226 158Q244 150 262 160" fill="none" stroke="#2b211f" stroke-width="7.5" stroke-linecap="round"/>
+        <!-- olhos fechados sorrindo -->
+        <path d="M168 194Q181 182 194 194M228 194Q241 182 254 194" fill="none" stroke="#2b1d1a" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- óculos -->
+        <g fill="#ffffff" fill-opacity=".22" stroke="#20232a" stroke-width="5">
+          <rect x="155" y="170" width="52" height="40" rx="13"/>
+          <rect x="215" y="170" width="52" height="40" rx="13"/>
+        </g>
+        <path d="M207 186Q211 181 215 186M155 182L138 180M267 182L284 180" fill="none" stroke="#20232a" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- bochechas, nariz, boca -->
+        <ellipse cx="168" cy="228" rx="13" ry="7" fill="#f08f8f" opacity=".45"/>
+        <ellipse cx="254" cy="228" rx="13" ry="7" fill="#f08f8f" opacity=".45"/>
+        <path d="M211 204Q218 220 208 224" fill="none" stroke="#d48f6c" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M172 236Q211 286 250 236Q211 248 172 236Z" fill="#7a1f2b"/>
+        <path d="M176 238Q211 250 246 238Q242 252 211 254Q180 252 176 238Z" fill="#fff"/>
+        <path d="M192 266Q211 276 230 266Q220 260 211 261Q202 260 192 266Z" fill="#e05a6a"/>
+        <path d="M190 268Q211 296 232 268Q232 286 211 290Q190 286 190 268Z" fill="#5a4038" opacity=".35"/>
+        <path d="M180 236Q211 226 242 236" fill="none" stroke="#5a4038" stroke-width="3" opacity=".3" stroke-linecap="round"/>
+        <!-- braços e mãos unidas -->
+        <path d="M120 440L148 384Q170 372 192 390L180 440Z M300 440L272 384Q250 372 228 390L240 440Z" fill="#f6cba8"/>
+        <path d="M146 386Q170 370 194 392L198 400L146 398Z M274 386Q250 370 226 392L222 400L274 398Z" fill="#1f5fd1"/>
+        <path d="M210 326C198 326 190 344 190 364L192 418L228 418L230 364C230 344 222 326 210 326Z" fill="#f6cba8" stroke="#d48f6c" stroke-width="2.5"/>
+        <path d="M210 330V418M199 344L201 380M221 344L219 380" fill="none" stroke="#d48f6c" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- balões -->
+        <g class="bub" font-family="Poppins,sans-serif" font-weight="800" font-style="italic">
+          <rect x="6" y="64" width="128" height="52" rx="18" fill="#1747c4"/><path d="M104 114l18 18-4-22z" fill="#1747c4"/>
+          <text x="70" y="98" font-size="22" fill="#fff" text-anchor="middle">Hello!</text>
+        </g>
+        <g class="bub b2" font-family="Poppins,sans-serif" font-weight="800" font-style="italic">
+          <rect x="300" y="24" width="116" height="52" rx="18" fill="#ffc72c"/><path d="M316 74l-14 20 30-18z" fill="#ffc72c"/>
+          <text x="358" y="58" font-size="20" fill="#0c2878" text-anchor="middle">Let's talk!</text>
+        </g>
       </svg>
     </div>
   </div>
 </header>
 
-<section class="band sec" id="beneficios">
+<section class="band bens" aria-label="Benefícios">
   <div class="wrap">
-    <h2 class="disp">O que o inglês pode fazer por você</h2>
-    <p class="lead">Cada aluno tem um motivo para aprender. As aulas partem do seu objetivo.</p>
-    <div class="grid4">
-      <div class="ben" style="--c:var(--red)"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></b><h3>Melhore sua conversação</h3><p>Ganhe fluidez para falar e entender inglês no dia a dia, sem travar.</p></div>
-      <div class="ben" style="--c:var(--orange)"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16l20-6-3-3-7 2-5-4-2 1 3 5-4 1-2-1-1 1z"/><path d="M3 21h18"/></svg></b><h3>Viaje sem medo de falar inglês</h3><p>Aeroporto, hotel, restaurante: resolva tudo sozinho e aproveite a viagem.</p></div>
-      <div class="ben" style="--c:var(--blue)"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></b><h3>Avance na sua carreira</h3><p>Entrevistas, reuniões e e-mails em inglês deixam de ser um obstáculo.</p></div>
-      <div class="ben" style="--c:var(--purple)"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></b><h3>Passe em exames e realize seus sonhos</h3><p>Prepare-se para a prova, o intercâmbio ou aquele plano que depende do inglês.</p></div>
+    <div class="ben"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="3"/></svg></i>Melhore sua conversação</div>
+    <div class="ben"><i><svg viewBox="0 0 24 24" fill="#fff"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg></i>Viaje sem medo de falar inglês</div>
+    <div class="ben"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></i>Avance na sua carreira</div>
+    <div class="ben"><i><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 3L1 9l11 6 9-4.9V17h2V9z"/><path d="M5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg></i>Passe em exames e realize seus sonhos</div>
+  </div>
+</section>
+
+<section class="band sec" id="foco">
+  <div class="wrap">
+    <h2 class="h">Foco em conversação, pronúncia e <em>vocabulário</em></h2>
+    <p class="lead">Aulas de inglês online do básico ao avançado, montadas para o seu objetivo, com material personalizado e gratuito.</p>
+    <div class="focus">
+      <div class="fc" style="--c:#e2245a"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3a2 2 0 0 1-2-2v-1"/><path d="M3 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3a2 2 0 0 1-2-2z"/></svg></b><h3>Conversação</h3><p>Prática de fala em situações do dia a dia, para você perder o medo e responder sem travar.</p><q>“How was your weekend?” <span>· Como foi seu fim de semana?</span></q></div>
+      <div class="fc" style="--c:#f39200"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></b><h3>Pronúncia</h3><p>Treino dos sons do inglês para você ser entendido e entender quem fala com você.</p><q>think × sink <span>· o som do “th” muda tudo</span></q></div>
+      <div class="fc" style="--c:#1e9bd7"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></b><h3>Vocabulário</h3><p>Palavras, expressões e gírias que os nativos usam de verdade, além do livro.</p><q>“Piece of cake” <span>· algo muito fácil</span></q></div>
     </div>
   </div>
 </section>
 
-<section class="band sec how" id="aulas">
+<section class="band sec plans-sec pat" id="planos">
   <div class="wrap">
-    <div>
-      <h2 class="disp">Como são as aulas</h2>
-      <p class="lead">Aulas de inglês online, no seu ritmo, de onde você estiver.</p>
-      <div class="levels">
-        <small>Do básico ao avançado</small>
-        <div class="bar"><span></span><span></span><span></span></div>
-        <div><span>Básico</span><span>Intermediário</span><span>Avançado</span></div>
+    <h2 class="h">Seu inglês merece esse <em>investimento!</em></h2>
+    <p class="lead">Escolha o plano que cabe na sua rotina. Todos com valor promocional e desconto todo mês.</p>
+    <div class="plans" id="plans"></div>
+    <p class="plans-note">Todos os planos incluem aulas online pelo Microsoft Teams, acompanhamento pelo WhatsApp e materiais personalizados e gratuitos. Seu inglês, no seu ritmo!</p>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <h2 class="h">Um gostinho do <em>conteúdo</em></h2>
+    <p class="lead">Nos destaques do Instagram tem expressões, comidas do mundo e curiosidades da língua. Dois exemplos:</p>
+    <div class="samples">
+      <div class="smp pat">
+        <p class="t">EXPRESSIONS</p>
+        <p class="s">Idioms, slangs, sayings &amp; other expressions in English</p>
+        <span class="big">Piece of Cake<small>(Algo muito fácil)</small></span>
+        <p class="note">Tradução literal: <em>pedaço de bolo</em>.</p>
+      </div>
+      <div class="smp pat">
+        <p class="t">YUMMY!</p>
+        <p class="s">Food &amp; Beverages from around the World</p>
+        <span class="big">S’more<small>The USA · Canada</small></span>
+        <p class="note">Meaning <em>“some more”</em>, it’s a dessert made of a toasted <em>marshmallow</em> and a piece of <em>chocolate</em> put inside two <em>Graham Crackers</em> or cookies.</p>
       </div>
     </div>
-    <ul class="feats">
-      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></i><div><h3>Online pelo Microsoft Teams</h3><p>Aulas ao vivo por vídeo, sem precisar sair de casa ou do trabalho.</p></div></li>
-      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V10M10 20V4M17 20v-7"/></svg></i><div><h3>Para todos os níveis</h3><p>Do primeiro “hello” ao inglês avançado: você começa de onde está.</p></div></li>
-      <li><i><svg viewBox="0 0 24 24"><use href="#wa"/></svg></i><div><h3>Acompanhamento pelo WhatsApp</h3><p>Ficou com dúvida entre uma aula e outra? É só mandar mensagem.</p></div></li>
-      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h5"/></svg></i><div><h3>Materiais personalizados e gratuitos</h3><p>Conteúdo preparado para o seu objetivo, sem custo extra com livros.</p></div></li>
-    </ul>
+    <div class="btns" style="margin-top:26px"><a class="btn o" href="https://www.instagram.com/teacher.tpureza" target="_blank" rel="noopener">Seguir @teacher.tpureza</a></div>
   </div>
 </section>
 
-<section class="band sec" id="comecar">
-  <div class="wrap">
-    <h2 class="disp">Como começar</h2>
-    <p class="lead">Três passos e você já está na primeira aula.</p>
-    <div class="steps">
-      <div class="step" style="--c:var(--red)"><i>1</i><div><h3>Chame no WhatsApp</h3><p>Conte o seu objetivo com o inglês: viagem, trabalho, prova ou conversação.</p></div></div>
-      <div class="step" style="--c:var(--blue)"><i>2</i><div><h3>Agende o horário</h3><p>Escolha o dia e o horário que cabem na sua rotina.</p></div></div>
-      <div class="step" style="--c:var(--purple)"><i>3</i><div><h3>Entre na aula pelo Teams</h3><p>É só abrir o link na hora marcada, pelo computador ou celular.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="band sec how contact" id="contato">
+<section class="band sec contact" id="contato" style="background:var(--soft)">
   <div class="wrap">
     <div>
-      <h2 class="disp">Fale com o Teacher Pureza</h2>
-      <p class="lead">Tire suas dúvidas e agende sua aula pelo WhatsApp. Acompanhe dicas de inglês no Instagram.</p>
-      <div class="btns">
-        <a class="btn wa" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agende sua aula agora</a>
-        <a class="btn line" href="https://www.instagram.com/teacher.tpureza" target="_blank" rel="noopener">Ver o Instagram</a>
+      <h2 class="h">Como <em>começar</em></h2>
+      <p class="lead">Três passos e você já está na primeira aula.</p>
+      <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+        <div class="step"><i>1</i><div><h3>Escolha seu plano</h3><p>Start, Progress, Intensive, Immersion ou VIP: o ritmo é você quem decide.</p></div></div>
+        <div class="step"><i>2</i><div><h3>Chame no WhatsApp</h3><p>Conte seu objetivo com o inglês e combine o dia e o horário das aulas.</p></div></div>
+        <div class="step"><i>3</i><div><h3>Entre na aula pelo Teams</h3><p>É só abrir o link na hora marcada, pelo computador ou pelo celular.</p></div></div>
       </div>
     </div>
     <div class="card">
       <dl>
         <dt>Aulas</dt><dd>Inglês online, do básico ao avançado</dd>
+        <dt>Foco</dt><dd>Conversação, pronúncia e vocabulário</dd>
         <dt>Plataforma</dt><dd>Microsoft Teams</dd>
-        <dt>WhatsApp</dt><dd><a href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener">(11) 94827-5074</a></dd>
+        <dt>WhatsApp</dt><dd><a href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener">+55 (11) 94827-5074</a></dd>
         <dt>Instagram</dt><dd><a href="https://www.instagram.com/teacher.tpureza" target="_blank" rel="noopener">@teacher.tpureza</a></dd>
       </dl>
+      <div class="btns" style="margin-top:22px"><a class="btn y" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener"><span class="arw"><svg><use href="#arrow"/></svg></span>Agende sua aula agora!</a></div>
     </div>
   </div>
 </section>
 
 <section class="band cta">
   <div class="wrap">
-    <h2 class="disp">Seu inglês abre portas. <span>Bora começar?</span></h2>
-    <a class="btn wa" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agende sua aula agora</a>
+    <p class="k">Keep calm <span>and</span> study English</p>
+    <p class="w">with <b>Teacher</b> <i>Pureza</i></p>
+    <a class="btn y" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener"><span class="arw"><svg><use href="#arrow"/></svg></span>Agende sua aula agora!</a>
+    <p class="tag">Invista no seu inglês!</p>
   </div>
-  <div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 </section>
 
 <footer class="band" style="padding-block:20px">
-  <div class="wrap"><span>Teacher Pureza · Aulas de inglês online</span><span>Prévia de site feita por Marcos Teodoro</span></div>
+  <div class="wrap"><span>Teacher Pureza · Aprenda Inglês. Conquiste Novos Horizontes.</span><span>Prévia de site feita por Marcos Teodoro</span></div>
 </footer>
 
 <a class="btn float" href="https://wa.me/5511948275074?text=Ol%C3%A1%2C%20Teacher%20Pureza!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20de%20ingl%C3%AAs." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar aula</a>
 
+<script>
+{
+const P=[
+ {k:'a',l:'A',n:'Start',t:'Comece a construir sua <em>confiança</em> no inglês!',aulas:4,min:50,freq:'1 aula por semana',de:'340',por:'290',off:15,eco:'50'},
+ {k:'b',l:'B',n:'Progress',t:'Vá <em>mais longe</em> no seu inglês!',aulas:4,min:80,freq:'1 aula por semana',de:'500',por:'420',off:16,eco:'80',c:1},
+ {k:'c',l:'C',n:'Intensive',t:'Mais prática. Mais <em>confiança</em>. Mais <em>evolução</em>!',aulas:8,min:50,freq:'2 aulas por semana',de:'650',por:'520',off:20,eco:'130',c:1},
+ {k:'d',l:'D',n:'Immersion',t:'Mergulhe no inglês <em>de verdade</em>!',aulas:12,min:50,freq:'3 aulas por semana',de:'800',por:'640',off:20,eco:'160',c:1},
+ {k:'vip',l:'E',n:'VIP',t:'Uma rotina intensiva para <em>acelerar</em> seu aprendizado!',aulas:12,min:60,freq:'3 aulas por semana',de:'1.160',por:'870',off:25,eco:'290',c:1}
+];
+const wa=p=>'https://wa.me/5511948275074?text='+encodeURIComponent(`Olá, Teacher Pureza! Vim pelo site e quero saber mais sobre o Plano ${p.l} ${p.n} (R$ ${p.por}/mês).`);
+document.getElementById('plans').innerHTML=P.map(p=>`<article class="plan ${p.k}">
+ <div class="ph"><span class="lbl">${p.c?'<svg aria-hidden="true"><use href="#crown"/></svg>':''}PLANO <b>${p.l}</b></span><h3>${p.n.toUpperCase()}</h3><p>${p.t}</p></div>
+ <div class="pb">
+  <ul class="pf"><li><svg aria-hidden="true"><use href="#cal"/></svg>Até ${p.aulas} aulas por mês</li><li><svg aria-hidden="true"><use href="#clock"/></svg>${p.min} minutos por aula</li><li><svg aria-hidden="true"><use href="#bars"/></svg>Frequência prevista: ${p.freq}</li></ul>
+  <div class="price"><div><span class="orig">Valor original:<s>R$ ${p.de}/mês</s></span><span class="now"><small>R$ </small><strong>${p.por}</strong><span>/mês</span></span></div><div class="off"><strong>${p.off}%</strong><small>de desconto</small></div></div>
+  <div class="save">Economia de R$ ${p.eco} por mês!</div>
+  <a class="btn y" href="${wa(p)}" target="_blank" rel="noopener">Quero o Plano ${p.l}</a>
+ </div></article>`).join('');
+}
+</script>
 </body>
 </html>

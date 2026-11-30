@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barber Pop Barbearia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap">
+<style>
+/* VOICE occasion: a neighbourhood barbershop's own website
+   IDEA the barber pole and a pop-art shop sign: red, white and blue stripes, halftone dots, bold condensed lettering
+   PICTURE a large spinning barber pole with scissors and comb, on a halftone field
+   COLOUR ink #111, paper white, pole red #e5322d, pole blue #1f4fd6, sun yellow #ffd23f as accent
+   TYPE Anton display + Inter text
+   LAYOUT laptop: title and CTA left, pole picture right in one red band; phone: title, pole, button stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f5f5f2);--soft:light-dark(#f4f2ee,#1c1c1c);--line:light-dark(#e2ded6,#2e2e2e);--red:#e5322d;--blue:#1f4fd6;--sun:#ffd23f;--muted:light-dark(#555,#b5b5b0)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));background:#111;color:#fff}
+.logo{font-family:Anton,Impact,sans-serif;font-size:24px;letter-spacing:.01em;text-decoration:none}
+.logo b{color:var(--sun);font-weight:400}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+.hero h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(52px,8vw,104px);line-height:.98;letter-spacing:-.01em;margin:0 0 18px;text-transform:uppercase}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:0 0 26px}
+.rate{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;margin-bottom:22px;font-size:15px}
+.rate span{color:var(--sun);letter-spacing:2px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:3px solid #111;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.wa{background:var(--sun);color:#111}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.fig{position:relative;min-height:440px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.sec h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,56px);line-height:1.02;margin:0 0 8px;text-transform:uppercase}
+.sec .lead{color:var(--muted);margin:0 0 28px;max-width:40em}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.item{border:3px solid var(--ink);border-radius:18px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;background:var(--bg);box-shadow:6px 6px 0 var(--blue)}
+.item h3{margin:0;font-size:20px}
+.item .p{font-family:Anton,Impact,sans-serif;font-size:30px;white-space:nowrap}
+.item small{grid-column:1/-1;color:var(--muted);font-size:15px}
+.item.ask .p{font-family:Inter,sans-serif;font-size:15px;font-weight:700;color:var(--red)}
+.how{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start}
+.step i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;font-family:Anton,Impact,sans-serif;font-size:26px}
+.step h3{margin:6px 0 4px;font-size:19px}
+.step p{margin:0;color:var(--muted)}
+.where .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.card{border:3px solid var(--ink);border-radius:22px;padding:26px;background:var(--bg)}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}
+.card dt{font-weight:700}
+.card dd{margin:0}
+.cta{background:#111;color:#fff}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,5vw,58px);line-height:1;margin:0;text-transform:uppercase}
+.cta h2 b{color:var(--sun);font-weight:400}
+footer{background:#111;color:#bdbdb8;font-size:14px;border-top:1px solid #2a2a2a}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:5;display:none}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px;order:2}.steps{grid-template-columns:minmax(0,1fr)}.where .wrap{grid-template-columns:minmax(0,1fr)}.float{display:inline-flex}}
+@keyframes rise{from{transform:translateY(0)}to{transform:translateY(-48px)}}
+.spin{animation:rise 1.6s linear infinite}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}.btn{transition:none}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#topo">BARBER <b>POP</b></a>
+  <div class="links"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#onde">Onde fica</a></div>
+</nav>
+
+<header class="hero band" id="topo">
+  <div class="wrap">
+    <div>
+      <div class="rate"><span>★★★★★</span> 5,0 no Google · 38 avaliações</div>
+      <h1>Corte na régua em Brotas</h1>
+      <p>Barbearia no Alto do Saldanha, com atendimento por ordem de chegada. Corte, barba, platinado e luzes, sem complicação.</p>
+      <div class="btns">
+        <a class="btn wa" href="https://wa.me/5571992340021?text=Oi%2C%20vim%20pelo%20site%20da%20Barber%20Pop" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn ghost" href="#servicos">Ver preços</a>
+      </div>
+    </div>
+    <div class="fig" id="pole" aria-hidden="true"></div>
+  </div>
+</header>
+
+<section class="band sec" id="servicos">
+  <div class="wrap">
+    <h2>Serviços e preços</h2>
+    <p class="lead">Valores da casa. Chegou, entrou na fila, saiu na régua.</p>
+    <div class="menu" id="menu"></div>
+  </div>
+</section>
+
+<section class="band sec how" id="como">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="lead">Aqui não tem agenda: o atendimento é por ordem de chegada.</p>
+    <div class="steps">
+      <div class="step"><i>1</i><div><h3>Chama no WhatsApp</h3><p>Pergunta como está o movimento antes de sair de casa.</p></div></div>
+      <div class="step"><i>2</i><div><h3>Chega na barbearia</h3><p>Rua Alto do Saldanha, 34, em Brotas. Quem chega primeiro é atendido primeiro.</p></div></div>
+      <div class="step"><i>3</i><div><h3>Sai na régua</h3><p>Corte, barba, platinado ou luzes: é só pedir.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec where" id="onde">
+  <div class="wrap">
+    <div>
+      <h2>Onde fica</h2>
+      <p class="lead">No Alto do Saldanha, em Brotas, Salvador.</p>
+      <a class="btn wa" href="https://www.google.com/maps/place/?q=place_id:ChIJta9_DyUbFgcRT0XQu8cqhaM" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+    <div class="card">
+      <dl>
+        <dt>Endereço</dt><dd>Rua Alto do Saldanha, 34, Brotas, Salvador (BA)</dd>
+        <dt>Atendimento</dt><dd>Por ordem de chegada</dd>
+        <dt>WhatsApp</dt><dd>(71) 99234-0021</dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/barberpop.br" target="_blank" rel="noopener">@barberpop.br</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <h2>Bora dar um <b>tapa</b> no visual?</h2>
+    <a class="btn wa" href="https://wa.me/5571992340021?text=Oi%2C%20vim%20pelo%20site%20da%20Barber%20Pop" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:20px">
+  <div class="wrap"><span>Barber Pop Barbearia · Brotas, Salvador</span><span>Prévia de site feita por Marcos Teodoro</span></div>
+</footer>
+
+<a class="btn wa float" href="https://wa.me/5571992340021?text=Oi%2C%20vim%20pelo%20site%20da%20Barber%20Pop" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+{
+const S=[
+ {n:'Corte',p:'R$ 30',d:'O corte do jeito que você pedir.'},
+ {n:'Barba lisa',p:'R$ 20',d:'Barba feita e alinhada.'},
+ {n:'Barba desenhada',p:'R$ 25',d:'Contorno e desenho do jeito que você pedir.'},
+ {n:'Platinado',p:'Consulte',d:'Pergunta o valor no WhatsApp.',ask:1},
+ {n:'Luzes',p:'Consulte',d:'Pergunta o valor no WhatsApp.',ask:1}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('menu').innerHTML=S.map(s=>`<div class="item${s.ask?' ask':''}"><h3>${esc(s.n)}</h3><span class="p">${esc(s.p)}</span><small>${esc(s.d)}</small></div>`).join('');
+const box=document.getElementById('pole');
+const draw=()=>{
+ const W=box.clientWidth,H=box.clientHeight;
+ const pw=Math.min(120,W*.24),ph=H*.72,px=W/2-pw/2,py=H*.14;
+ let dots='';
+ for(let y=10;y<H;y+=18)for(let x=(y/18%2)*9;x<W;x+=18){const r=1.5+2.5*(1-Math.abs(x-W/2)/(W/2));dots+=`<circle cx="${x}" cy="${y}" r="${r.toFixed(1)}"/>`}
+ let stripes='';
+ for(let i=-2;i<Math.ceil(ph/24)+4;i++){const y=i*24;stripes+=`<path d="M0 ${y} L${pw} ${y-34} L${pw} ${y-22} L0 ${y+12}Z" fill="${i%2?'#1f4fd6':'#e5322d'}"/>`}
+ box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+ <defs><clipPath id="c"><rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="10"/></clipPath>
+ <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".25"/><stop offset=".35" stop-color="#fff" stop-opacity=".35"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient></defs>
+ <g fill="#ffd23f" opacity=".35">${dots}</g>
+ <ellipse cx="${W/2}" cy="${py+ph+30}" rx="${pw*1.1}" ry="12" fill="#000" opacity=".25"/>
+ <rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="10" fill="#fff"/>
+ <g clip-path="url(#c)"><g transform="translate(${px} ${py})"><g class="spin">${stripes}</g></g></g>
+ <rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="10" fill="url(#g)"/>
+ <rect x="${px-14}" y="${py-34}" width="${pw+28}" height="40" rx="12" fill="#111"/>
+ <circle cx="${W/2}" cy="${py-46}" r="18" fill="#ffd23f" stroke="#111" stroke-width="4"/>
+ <rect x="${px-14}" y="${py+ph-6}" width="${pw+28}" height="40" rx="12" fill="#111"/>
+ <g transform="translate(${px+pw+28} ${py+ph*.25}) rotate(-25)" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round">
+  <circle cx="0" cy="0" r="14" fill="#fff"/><circle cx="34" cy="0" r="14" fill="#fff"/>
+  <path d="M8 -10 L70 -64 M26 -10 L-30 -64" stroke="#fff" stroke-width="10"/><path d="M8 -10 L70 -64 M26 -10 L-30 -64"/>
+ </g>
+ <g transform="translate(${px-70} ${py+ph*.62}) rotate(18)">
+  <rect x="0" y="0" width="54" height="16" rx="4" fill="#111"/>
+  ${Array.from({length:9},(_,i)=>`<rect x="${4+i*6}" y="14" width="3" height="20" rx="1" fill="#111"/>`).join('')}
+ </g>
+ </svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>

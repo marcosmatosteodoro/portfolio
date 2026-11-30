@@ -1,5 +1,19 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {/* config options here */};
+const nextConfig: NextConfig = {
+  // Prévias de site para clientes: HTML estático em public/previa/<slug>.html,
+  // servido em /previa/<slug> (sem extensão) e fora dos buscadores.
+  async rewrites() {
+    return [{ source: "/previa/:slug", destination: "/previa/:slug.html" }];
+  },
+  async headers() {
+    return [
+      {
+        source: "/previa/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
+};
 
 export default nextConfig;

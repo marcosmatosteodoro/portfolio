@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barber da Mara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* VOICE occasion: a barbershop run by a woman barber, warm and confident
+   IDEA a welcome coupon: the first-visit price printed like a ticket stub, next to a big pair of scissors
+   PICTURE a large coral ticket with the first-cut price and a drawn pair of scissors cutting through it
+   COLOUR deep teal #0d4f54 ground, coral #ff6b4a, sand #fff4e8, ink #0b1f21
+   TYPE Bebas Neue + Inter
+   LAYOUT laptop: title left, ticket picture right; phone: title, ticket, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#fff4e8,#0b1f21);--ink:light-dark(#0b1f21,#fff4e8);--card:light-dark(#ffffff,#12302f);--muted:light-dark(#4d5b5a,#b7c9c7);--teal:#0d4f54;--coral:#ff6b4a}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+nav{background:#0b1f21;color:#fff4e8;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.logo{font-family:'Bebas Neue',Impact,sans-serif;font-size:28px;letter-spacing:.04em;text-decoration:none}
+.logo b{color:var(--coral);font-weight:400}
+nav .l{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav .l a{text-decoration:none;opacity:.85}
+.hero{background:var(--teal);color:#fff4e8}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:32px;align-items:center}
+h1{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(56px,8.5vw,112px);line-height:.95;margin:0 0 16px;letter-spacing:.01em}
+h1 b{color:var(--coral);font-weight:400}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:0 0 24px;color:#dcefee}
+.rate{display:inline-flex;gap:10px;align-items:center;background:#0b1f21;border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px;margin-bottom:20px}
+.rate span{color:var(--coral);letter-spacing:2px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--coral)}
+.btn.main{background:var(--coral);color:#0b1f21}
+.btn.alt{color:#fff4e8;border-color:#fff4e8}
+.fig{position:relative;min-height:400px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.sec h2{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(40px,5vw,60px);margin:0 0 6px;line-height:1}
+.lead{color:var(--muted);margin:0 0 26px;max-width:40em}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.item{background:var(--card);border-radius:16px;padding:22px;border-left:6px solid var(--coral);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:baseline}
+.item h3{margin:0;font-size:20px}
+.item .p{font-family:'Bebas Neue',Impact,sans-serif;font-size:36px;white-space:nowrap;color:var(--coral)}
+.item small{grid-column:1/-1;color:var(--muted);font-size:15px}
+.how{background:color-mix(in srgb,var(--teal) 10%,var(--bg))}
+.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.day{background:var(--card);border-radius:16px;padding:22px}
+.day h3{margin:0 0 6px;font-size:19px}
+.day p{margin:0;color:var(--muted)}
+.day .t{display:inline-block;margin-bottom:10px;background:var(--teal);color:#fff4e8;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:700}
+.where .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.card{background:var(--card);border-radius:16px;padding:24px}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}
+dt{font-weight:700}
+dd{margin:0}
+.cta{background:#0b1f21;color:#fff4e8}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,60px);margin:0;line-height:1}
+.cta h2 b{color:var(--coral);font-weight:400}
+footer{background:#0b1f21;color:#9fb3b1;font-size:14px;border-top:1px solid #1f3a3b}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){.hero .wrap,.where .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:280px}.days{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<nav><a class="logo" href="#topo">Barber da <b>Mara</b></a><div class="l"><a href="#precos">Preços</a><a href="#horarios">Horários</a><a href="#onde">Onde fica</a></div></nav>
+
+<header class="hero band" id="topo">
+  <div class="wrap">
+    <div>
+      <div class="rate"><span>★★★★★</span> 5,0 no Google · 87 avaliações</div>
+      <h1>Primeira vez aqui? <b>Aproveita.</b></h1>
+      <p>Barbearia na Pituba com corte masculino caprichado. Na primeira visita, o corte sai por R$ 34,99.</p>
+      <div class="btns">
+        <a class="btn main" href="https://wa.me/5571991735811?text=Oi%2C%20vim%20pelo%20site%20da%20Barber%20da%20Mara" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+        <a class="btn alt" href="#precos">Ver preços</a>
+      </div>
+    </div>
+    <div class="fig" id="ticket" aria-hidden="true"></div>
+  </div>
+</header>
+
+<section class="band sec" id="precos">
+  <div class="wrap">
+    <h2>Preços da primeira visita</h2>
+    <p class="lead">Condição para quem vem pela primeira vez. Os outros serviços e valores, é só perguntar no WhatsApp.</p>
+    <div class="menu">
+      <div class="item"><h3>1º corte masculino</h3><span class="p">R$ 34,99</span><small>Para quem está chegando agora.</small></div>
+      <div class="item"><h3>Corte + barba</h3><span class="p">R$ 59,99</span><small>O combo completo na primeira visita.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec how" id="horarios">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="lead">Atendimento das 9h30 às 18h.</p>
+    <div class="days">
+      <div class="day"><span class="t">Segunda a quarta</span><h3>Com agendamento</h3><p>Chama no WhatsApp e marca o teu horário.</p></div>
+      <div class="day"><span class="t">Quinta e sexta</span><h3>Por ordem de chegada</h3><p>É só chegar: quem chega primeiro é atendido primeiro.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec where" id="onde">
+  <div class="wrap">
+    <div>
+      <h2>Onde fica</h2>
+      <p class="lead">Rua Paraíba, 250, na Pituba, em Salvador.</p>
+      <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Barber%20da%20Mara%20Rua%20Para%C3%ADba%20250%20Salvador" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+    <div class="card"><dl>
+      <dt>Endereço</dt><dd>R. Paraíba, 250, Pituba, Salvador (BA)</dd>
+      <dt>Horário</dt><dd>9h30 às 18h</dd>
+      <dt>WhatsApp</dt><dd>(71) 99173-5811</dd>
+    </dl></div>
+  </div>
+</section>
+
+<section class="band cta"><div class="wrap"><h2>Teu primeiro corte <b>te espera</b></h2><a class="btn main" href="https://wa.me/5571991735811?text=Oi%2C%20vim%20pelo%20site%20da%20Barber%20da%20Mara" target="_blank" rel="noopener">Agendar no WhatsApp</a></div></section>
+
+<footer class="band" style="padding-block:20px"><div class="wrap"><span>Barber da Mara · Pituba, Salvador</span><span>Prévia de site feita por Marcos Teodoro</span></div></footer>
+
+<script>
+{
+const box=document.getElementById('ticket');
+const draw=()=>{const W=box.clientWidth,H=box.clientHeight;
+const tw=Math.min(W*.82,420),th=Math.min(H*.5,210),tx=(W-tw)/2,ty=(H-th)/2;
+const fs=Math.max(40,th*.42);
+let holes='';for(let y=ty+14;y<ty+th-8;y+=18)holes+=`<circle cx="${tx+tw*.7}" cy="${y}" r="3" fill="#0d4f54"/>`;
+box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+<g transform="rotate(-6 ${W/2} ${H/2})">
+<rect x="${tx+8}" y="${ty+10}" width="${tw}" height="${th}" rx="18" fill="#0b1f21" opacity=".35"/>
+<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="18" fill="#ff6b4a"/>
+<circle cx="${tx+tw*.7}" cy="${ty}" r="12" fill="#0d4f54"/><circle cx="${tx+tw*.7}" cy="${ty+th}" r="12" fill="#0d4f54"/>
+${holes}
+<text x="${tx+24}" y="${ty+th*.3}" fill="#0b1f21" font-family="Inter,sans-serif" font-weight="700" font-size="${Math.max(13,th*.09)}">1º CORTE MASCULINO</text>
+<text x="${tx+20}" y="${ty+th*.78}" fill="#0b1f21" font-family="'Bebas Neue',Impact,sans-serif" font-size="${fs}">R$ 34,99</text>
+<text x="${tx+tw*.85}" y="${ty+th/2}" fill="#0b1f21" font-family="'Bebas Neue',Impact,sans-serif" font-size="${Math.max(20,th*.2)}" text-anchor="middle" transform="rotate(90 ${tx+tw*.85} ${ty+th/2})">MARA</text>
+</g>
+<g transform="translate(${W*.5} ${ty+th+40}) rotate(-20)" fill="none" stroke="#fff4e8" stroke-width="6" stroke-linecap="round">
+<circle cx="-20" cy="0" r="14" fill="#0d4f54"/><circle cx="20" cy="0" r="14" fill="#0d4f54"/>
+<path d="M-10 -10 L60 -80 M10 -10 L-60 -80"/>
+</g></svg>`};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>

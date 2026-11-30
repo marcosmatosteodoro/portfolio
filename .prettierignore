@@ -9,3 +9,6 @@ package-lock.json
 
 # Internal planning docs (not versioned / not formatted)
 planejamento/
+
+# Client site previews (static HTML, kept as delivered)
+public/previa/

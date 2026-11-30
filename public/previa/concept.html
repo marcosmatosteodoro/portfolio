@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barbearia Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* VOICE occasion: a classic neighbourhood barbershop's site
+   IDEA a gentleman's shop sign: black lacquer, brass lettering, the mustache from their logo
+   PICTURE a large brass mustache emblem on black with fine engraved rings
+   COLOUR black #0f0f0f, brass #c9a24a, bone #f3efe6
+   TYPE Oswald + Inter
+   LAYOUT laptop: title left, emblem right; phone: title, emblem, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe6,#0f0f0f);--ink:light-dark(#141414,#f3efe6);--card:light-dark(#ffffff,#181818);--muted:light-dark(#5a554b,#b9b2a3);--brass:#c9a24a;--blk:#0f0f0f}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+nav{background:var(--blk);color:#f3efe6;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:2px solid var(--brass)}
+.logo{font-family:Oswald,Impact,sans-serif;font-weight:700;letter-spacing:.06em;font-size:22px;text-decoration:none;text-transform:uppercase}
+.logo b{color:var(--brass)}
+nav .l{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav .l a{text-decoration:none;opacity:.85}
+.hero{background:var(--blk);color:#f3efe6}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+h1{font-family:Oswald,Impact,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(46px,7vw,92px);line-height:1;margin:0 0 18px;letter-spacing:.01em}
+h1 b{color:var(--brass);font-weight:700}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:0 0 24px;color:#d9d3c5}
+.rate{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--brass);border-radius:999px;padding:7px 16px;font-weight:600;font-size:15px;margin-bottom:20px}
+.rate span{color:var(--brass);letter-spacing:2px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:6px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--brass)}
+.btn.main{background:var(--brass);color:#111}
+.btn.alt{color:#f3efe6}
+.fig{position:relative;min-height:400px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.sec h2{font-family:Oswald,Impact,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(32px,4.5vw,50px);margin:0 0 8px;line-height:1.05}
+.lead{color:var(--muted);margin:0 0 26px;max-width:40em}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.item{background:var(--card);border:1px solid color-mix(in srgb,var(--brass) 55%,transparent);border-radius:10px;padding:20px 22px}
+.item h3{margin:0 0 4px;font-size:19px}
+.item p{margin:0;color:var(--muted);font-size:15px}
+.item .v{display:block;margin-top:10px;color:var(--brass);font-weight:700}
+.where .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.card{background:var(--card);border:1px solid color-mix(in srgb,var(--brass) 55%,transparent);border-radius:12px;padding:24px}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}
+dt{font-weight:700}
+dd{margin:0}
+.cta{background:var(--blk);color:#f3efe6}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;font-size:clamp(30px,4.5vw,52px);margin:0;line-height:1.05}
+.cta h2 b{color:var(--brass)}
+footer{background:var(--blk);color:#9e978a;font-size:14px;border-top:1px solid #2a2a2a}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){.hero .wrap,.where .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:260px}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<nav><a class="logo" href="#topo">Barbearia <b>Concept</b></a><div class="l"><a href="#servicos">Serviços</a><a href="#onde">Onde fica</a></div></nav>
+
+<header class="hero band" id="topo">
+  <div class="wrap">
+    <div>
+      <div class="rate"><span>★★★★★</span> 4,8 no Google · 169 avaliações</div>
+      <h1>Corte e barba com <b>conceito</b></h1>
+      <p>Barbearia na Pituba, em Salvador, para quem gosta de sair alinhado. Chama no WhatsApp e fala com a gente.</p>
+      <div class="btns">
+        <a class="btn main" href="https://wa.me/5571984708352?text=Oi%2C%20vim%20pelo%20site%20da%20Barbearia%20Concept" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn alt" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="fig" id="emb" aria-hidden="true"></div>
+  </div>
+</header>
+
+<section class="band sec" id="servicos">
+  <div class="wrap">
+    <h2>Serviços</h2>
+    <p class="lead">Os valores atualizados você confere direto com a gente no WhatsApp.</p>
+    <div class="menu">
+      <div class="item"><h3>Corte</h3><p>Do clássico ao degradê, do jeito que você pedir.</p><span class="v">Consulte no WhatsApp</span></div>
+      <div class="item"><h3>Barba</h3><p>Barba feita e alinhada.</p><span class="v">Consulte no WhatsApp</span></div>
+      <div class="item"><h3>Corte + barba</h3><p>Os dois juntos, numa ida só.</p><span class="v">Consulte no WhatsApp</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec where" id="onde">
+  <div class="wrap">
+    <div>
+      <h2>Onde fica</h2>
+      <p class="lead">Alameda Benevento, 217, na Pituba, em Salvador.</p>
+      <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Barbearia%20Concept%20Alameda%20Benevento%20217%20Salvador" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+    <div class="card"><dl>
+      <dt>Endereço</dt><dd>Al. Benevento, 217, Pituba, Salvador (BA)</dd>
+      <dt>WhatsApp</dt><dd>(71) 98470-8352</dd>
+      <dt>Avaliação</dt><dd>4,8 no Google, com 169 avaliações</dd>
+    </dl></div>
+  </div>
+</section>
+
+<section class="band cta"><div class="wrap"><h2>Bora ficar <b>na régua</b>?</h2><a class="btn main" href="https://wa.me/5571984708352?text=Oi%2C%20vim%20pelo%20site%20da%20Barbearia%20Concept" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+
+<footer class="band" style="padding-block:20px"><div class="wrap"><span>Barbearia Concept · Pituba, Salvador</span><span>Prévia de site feita por Marcos Teodoro</span></div></footer>
+
+<script>
+{
+const box=document.getElementById('emb');
+const draw=()=>{const W=box.clientWidth,H=box.clientHeight,cx=W/2,cy=H/2,R=Math.min(W,H)*.42;
+let rings='';for(let i=0;i<3;i++)rings+=`<circle cx="${cx}" cy="${cy}" r="${R-i*10}" fill="none" stroke="#c9a24a" stroke-width="${i?1:3}" opacity="${1-i*.25}"/>`;
+let ticks='';for(let a=0;a<360;a+=10){const t=a*Math.PI/180;ticks+=`<line x1="${cx+Math.cos(t)*(R-34)}" y1="${cy+Math.sin(t)*(R-34)}" x2="${cx+Math.cos(t)*(R-26)}" y2="${cy+Math.sin(t)*(R-26)}" stroke="#c9a24a" stroke-width="2" opacity=".6"/>`}
+const s=R/120;
+box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${rings}${ticks}
+<g transform="translate(${cx} ${cy+6}) scale(${s})" fill="#c9a24a">
+<path d="M0 -6 C-14 -30 -46 -30 -60 -10 C-72 6 -86 10 -100 0 C-92 26 -60 36 -36 22 C-20 13 -8 6 0 6 C8 6 20 13 36 22 C60 36 92 26 100 0 C86 10 72 6 60 -10 C46 -30 14 -30 0 -6Z"/>
+</g>
+<text x="${cx}" y="${cy-R*.42}" text-anchor="middle" fill="#c9a24a" font-family="Oswald,Impact,sans-serif" font-size="${Math.max(14,R*.13)}" letter-spacing="4">CONCEPT</text>
+<text x="${cx}" y="${cy+R*.55}" text-anchor="middle" fill="#c9a24a" font-family="Oswald,Impact,sans-serif" font-size="${Math.max(12,R*.09)}" letter-spacing="3">BARBEARIA · SALVADOR</text></svg>`};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>

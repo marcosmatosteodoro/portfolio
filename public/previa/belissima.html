@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Belíssima Depilação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* VOICE occasion: Belíssima's own studio page, elegant and welcoming
+   IDEA their shopfront: black and gold sign, the gold script logo, "Sua intimidade em boas mãos"
+   PICTURE their gold logo large on black, then the real photo of the entrance
+   COLOUR black #0c0a08, gold #d4a72c, sign yellow #f2c230, warm white #fbf6ea
+   TYPE Cormorant Garamond for headings, Inter for text
+   LAYOUT laptop: logo right, title left in a black band; then a photo band; phone: logo, title, button */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ea,#0c0a08);--ink:light-dark(#1b1510,#fbf6ea);--card:light-dark(#ffffff,#17130e);--muted:light-dark(#5f5446,#c9bda6);--gold:#d4a72c;--yel:#f2c230;--blk:#0c0a08}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+nav{background:var(--blk);color:#fbf6ea;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid #3a2f17}
+.logo{font-family:'Great Vibes',cursive;font-size:32px;color:var(--gold);text-decoration:none;line-height:1}
+nav .l{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav .l a{text-decoration:none;opacity:.85}
+.hero{background:var(--blk);color:#fbf6ea}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,80px);line-height:1.02;margin:0 0 16px;color:#fbf6ea}
+h1 b{color:var(--gold);font-weight:700}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:0 0 24px;color:#e7dcc4}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--gold);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.badge span{color:var(--gold)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--gold)}
+.btn.main{background:var(--yel);border-color:var(--yel);color:#1b1510}
+.btn.alt{color:#fbf6ea}
+.logoimg{width:100%;border-radius:18px}
+.sec h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(36px,4.5vw,54px);margin:0 0 8px;line-height:1.05}
+.lead{color:var(--muted);margin:0 0 26px;max-width:42em}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.c{background:var(--card);border-radius:18px;padding:22px;border:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+.c h3{margin:0 0 6px;font-size:19px}
+.c p{margin:0;color:var(--muted)}
+.c .n{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:44px;line-height:1;color:var(--gold);margin-bottom:8px}
+.space .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.photo{border-radius:20px;overflow:hidden;border:3px solid var(--gold);max-height:620px}
+.photo img{width:100%;height:100%;object-fit:cover}
+.who{display:flex;gap:18px;align-items:center;margin-top:22px}
+.av{flex:none;width:96px;height:96px;border-radius:50%;border:3px solid var(--gold);background:url(/previa/img/belissima-mirian.jpg) no-repeat;background-size:400px auto;background-position:2px -16px}
+.who b{display:block;font-size:18px}
+.who span{color:var(--muted);font-size:15px}
+.note{margin-top:18px;background:color-mix(in srgb,var(--yel) 22%,var(--card));border-radius:14px;padding:14px 18px;font-size:15px}
+.where .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px}
+dt{font-weight:700}
+dd{margin:0}
+.cta{background:var(--blk);color:#fbf6ea}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(34px,4.5vw,54px);margin:0;line-height:1.05}
+.cta h2 b{color:var(--gold)}
+footer{background:var(--blk);color:#a99c82;font-size:14px;border-top:1px solid #3a2f17}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){.hero .wrap,.space .wrap,.where .wrap{grid-template-columns:minmax(0,1fr)}.hero .logoimg{order:-1}.grid3{grid-template-columns:minmax(0,1fr)}.photo{max-height:480px}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<nav><a class="logo" href="#topo">Belíssima</a><div class="l"><a href="#porque">Por que nós</a><a href="#espaco">O espaço</a><a href="#onde">Onde fica</a></div></nav>
+
+<header class="hero band" id="topo">
+  <div class="wrap">
+    <div>
+      <div class="badges"><div class="badge"><span>★★★★★</span> 5,0 no Google</div><div class="badge"><span>27 anos</span> de experiência</div></div>
+      <h1>Sua intimidade em <b>boas mãos</b></h1>
+      <p>Studio de depilação em Itapuã, com 27 anos de experiência, cuidado e segurança em cada atendimento. Atendemos homens e mulheres, com hora marcada.</p>
+      <div class="btns">
+        <a class="btn main" href="https://wa.me/5571981584763?text=Oi%2C%20quero%20agendar%20uma%20depila%C3%A7%C3%A3o" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+        <a class="btn alt" href="#espaco">Conhecer o espaço</a>
+      </div>
+    </div>
+    <img class="logoimg" src="/previa/img/belissima-logo.jpg" alt="Logo da Belíssima">
+  </div>
+</header>
+
+<section class="band sec" id="porque">
+  <div class="wrap">
+    <h2>Por que a Belíssima</h2>
+    <p class="lead">Depilação é um momento de confiança. Aqui ele é tratado assim.</p>
+    <div class="grid3">
+      <div class="c"><div class="n">27</div><h3>Anos de experiência</h3><p>Quase três décadas cuidando de quem chega até a gente.</p></div>
+      <div class="c"><div class="n">♡</div><h3>Cuidado e atenção</h3><p>Atendimento com calma, do começo ao fim, no teu horário.</p></div>
+      <div class="c"><div class="n">✓</div><h3>Segurança</h3><p>Um espaço limpo e reservado, para você ficar à vontade.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec space" id="espaco" style="background:color-mix(in srgb,var(--gold) 10%,var(--bg))">
+  <div class="wrap">
+    <div class="photo"><img src="/previa/img/belissima-entrada.jpg" alt="Entrada do Studio Belíssima em Itapuã"></div>
+    <div>
+      <h2>O nosso espaço</h2>
+      <p class="lead">Um studio aconchegante em Itapuã, pensado para você se sentir em casa. Homens e mulheres são bem-vindos.</p>
+      <div class="note">Atendimento só com hora marcada. Os valores você confere no WhatsApp, na hora de agendar.</div>
+      <div class="who"><div class="av" role="img" aria-label="Mírian Andrade"></div><div><b>Mírian Andrade</b><span>À frente da Belíssima · <a href="https://www.instagram.com/belissima.itapua" target="_blank" rel="noopener">@belissima.itapua</a></span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec where" id="onde">
+  <div class="wrap">
+    <div>
+      <h2>Onde fica</h2>
+      <p class="lead">Rua Km-17, 73, em Itapuã, Salvador.</p>
+      <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Bel%C3%ADssima%20Rua%20Km-17%2073%20Itapu%C3%A3%20Salvador" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+    <div class="c"><dl>
+      <dt>Endereço</dt><dd>R. Km-17, 73, Itapuã, Salvador (BA)</dd>
+      <dt>Atendimento</dt><dd>Com hora marcada, homens e mulheres</dd>
+      <dt>WhatsApp</dt><dd>(71) 98158-4763</dd>
+      <dt>Instagram</dt><dd><a href="https://www.instagram.com/belissima.itapua" target="_blank" rel="noopener">@belissima.itapua</a> · <a href="https://www.instagram.com/mirianbelissima" target="_blank" rel="noopener">@mirianbelissima</a></dd>
+    </dl></div>
+  </div>
+</section>
+
+<section class="band cta"><div class="wrap"><h2>Agenda a tua <b>depilação</b></h2><a class="btn main" href="https://wa.me/5571981584763?text=Oi%2C%20quero%20agendar%20uma%20depila%C3%A7%C3%A3o" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+
+<footer class="band" style="padding-block:20px"><div class="wrap"><span>Belíssima Stúdio de Depilação · Itapuã, Salvador</span><span>Prévia de site feita por Marcos Teodoro</span></div></footer>
+</body>
+</html>

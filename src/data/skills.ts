@@ -29,6 +29,8 @@ export const skillGroups: SkillGroup[] = [
   {
     category: { "pt-BR": "IA e LLMs", en: "AI & LLMs" },
     items: [
+      "Claude Code (multi-agent)",
+      "Spec-Driven Development",
       "OpenAI API",
       "Claude API (tool use)",
       "MCP (Model Context Protocol)",

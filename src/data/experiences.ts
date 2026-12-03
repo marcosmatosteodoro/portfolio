@@ -30,12 +30,16 @@ export const experiences: Experience[] = [
       "pt-BR": [
         "Construo e mantenho sistemas críticos da principal plataforma B2B do mercado automotivo brasileiro, que conecta lojistas e empresas do setor na negociação de veículos, atuando com várias squads em ambiente de alta escala.",
         "Entrego funcionalidades full-stack com Node.js, TypeScript, React e PHP, incluindo APIs e integrações com serviços internos e externos.",
+        "Conduzo o desenvolvimento com orquestração de agentes de IA (Claude Code): um fluxo guiado por especificação em que agentes especializados escrevem a especificação, o plano e as tarefas, implementam e passam por portões automáticos de code review, segurança e QA antes do merge — mais de 90 especificações e 900 tarefas concluídas nesse fluxo.",
+        "Sou o principal mantenedor do workspace de IA usado pelo time: diretrizes de código por projeto, lições aprendidas, verificação visual de telas com Playwright e sincronização com o Jira, padronizando como as squads trabalham com agentes.",
         "Mantenho os sistemas legados em PHP estáveis enquanto os melhoro aos poucos, garantindo a continuidade do negócio.",
         "Participo das decisões técnicas e da melhoria contínua da qualidade do código, com foco em segurança, performance e escalabilidade.",
       ],
       en: [
         "Build and maintain business-critical systems for Brazil's leading B2B automotive platform, which connects dealerships and industry players in vehicle trading, working across multiple squads in a high-scale environment.",
         "Ship full-stack features with Node.js, TypeScript, React and PHP, including APIs and integrations with internal and external services.",
+        "Drive development through AI agent orchestration (Claude Code): a spec-driven workflow where specialized agents write the spec, plan and tasks, implement them and pass automated code review, security and QA gates before merge — 90+ specs and 900+ tasks completed this way.",
+        "Lead maintainer of the team's shared AI workspace: per-project coding guidelines, lessons learned, Playwright-based visual screen checks and Jira sync, standardizing how squads work with agents.",
         "Keep legacy PHP systems stable while improving them incrementally, protecting business continuity.",
         "Contribute to technical decisions and continuous code-quality improvements, with a strong focus on security, performance and scalability.",
       ],
@@ -57,7 +61,7 @@ export const experiences: Experience[] = [
     },
     highlights: {
       "pt-BR": [
-        "Promovido a Tech Lead em um ano; liderei os times de front-end, back-end, mobile, QA e integração 3D e fui responsável pelo ciclo completo, da arquitetura ao deploy.",
+        "Promovido a Tech Lead em um ano; liderei 15 pessoas nos times de front-end, back-end, mobile, QA e integração 3D e fui responsável pelo ciclo completo, da arquitetura ao deploy.",
         "Construí uma plataforma de reuniões em tempo real (estilo Google Meet) com streaming 3D em 4K usando Node.js, TypeScript, React e Next.js, integrando OAuth, PubNub (chat e vídeo) e Dolby (áudio premium).",
         "Reduzi o custo de manutenção do app mobile ao substituir o app em Flutter por um app em WebView (Ruby + React).",
         "Redesenhei o front-end principal (Ruby, Hotwire Turbo, Stimulus), melhorando usabilidade e performance sem reescrever a stack, com testes em Jest para evitar regressões.",
@@ -65,7 +69,7 @@ export const experiences: Experience[] = [
         "Defini os padrões de engenharia do time: testes unitários e de integração em 100% dos projetos, pipelines de CI/CD no GitHub com GitFlow, code review e guias de código para React, TypeScript e Ruby.",
       ],
       en: [
-        "Promoted to Tech Lead within a year; led the front-end, back-end, mobile, QA and 3D integration teams and owned the full cycle, from architecture to deployment.",
+        "Promoted to Tech Lead within a year; led 15 people across the front-end, back-end, mobile, QA and 3D integration teams and owned the full cycle, from architecture to deployment.",
         "Built a real-time meeting platform (Google Meet style) with 4K 3D streaming using Node.js, TypeScript, React and Next.js, integrating OAuth, PubNub (chat and video) and Dolby (premium audio).",
         "Cut mobile maintenance costs by replacing the Flutter app with a WebView-based app (Ruby + React).",
         "Redesigned the main front-end (Ruby, Hotwire Turbo, Stimulus) for better usability and performance without a stack rewrite, adding Jest tests to prevent regressions.",

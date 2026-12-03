@@ -35,8 +35,8 @@ export const profile = {
       label: { "pt-BR": "anos em software de produção", en: "years shipping production software" },
     },
     {
-      value: "5",
-      label: { "pt-BR": "times liderados como Tech Lead", en: "teams led as Tech Lead" },
+      value: "15",
+      label: { "pt-BR": "pessoas lideradas como Tech Lead", en: "people led as Tech Lead" },
     },
     {
       value: "~3",

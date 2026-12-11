@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>El Niño de Oro</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Grenze+Gotisch:wght@600;800&display=swap">
+<style>
+/* LAYOUT: a página é a estação do barbeiro: parede de concreto com o nome em ouro, e embaixo a bancada preta com as máquinas laranja. Depois, serviços e a semana de horários como agenda. */
+:root{
+  --wall:#d9d6cf; --wall-2:#c9c5bc; --bench:#191817; --wood:#6b4a30;
+  --clip:#f26a1b; --gold:#d8a01f; --gold-deep:#5c3d05;
+  --ink:#1d1b19; --soft:#55504a; --paper:#f4f2ed; --zap:#157a43;
+  --display:"Grenze Gotisch","Old English Text MT",Georgia,serif;
+  --text:"Barlow","Segoe UI",system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 18px/1.55 var(--text);overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+.in{max-width:1160px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{scroll-margin-top:calc(12px + env(safe-area-inset-top,0px))}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--clip);outline-offset:3px}
+h2{font:800 clamp(42px,6.4vw,72px)/.95 var(--display);text-wrap:balance}
+
+.menu{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-block:14px;font-weight:600;font-size:16px}
+.menu div{display:flex;flex-wrap:wrap;gap:4px 22px}
+.menu a{text-decoration:none;padding-block:8px}
+.menu a:hover{text-decoration:underline;text-underline-offset:5px}
+
+.hero .in{display:grid;justify-items:center;text-align:center;padding-top:4px}
+.hero h1{font:800 clamp(84px,15.5vw,184px)/.78 var(--display);letter-spacing:-.01em;color:var(--gold);text-shadow:0 1px 0 var(--gold-deep),0 2px 0 var(--gold-deep),0 4px 0 var(--gold-deep),0 10px 16px rgba(50,35,5,.28);padding-bottom:.12em}
+.hero h1 span{display:block;white-space:nowrap}
+.hero h1 small{display:block;font:700 clamp(17px,2.2vw,24px)/1.2 var(--text);letter-spacing:0;color:var(--ink);text-shadow:none;margin-bottom:22px}
+.lead{font-weight:600;font-size:clamp(21px,2.5vw,27px);line-height:1.35;max-width:27em;text-wrap:balance;margin-top:12px}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;border-radius:4px;font-weight:700;text-decoration:none;transition:background .15s}
+.go{background:var(--ink);color:#fff}.go:hover{background:#000}
+.alt{border:2px solid var(--ink)}.alt:hover{background:var(--wall-2)}
+.nota{margin-top:18px;color:var(--soft);font-weight:500}
+.nota b{color:var(--ink)}
+.counter{margin-top:22px;background:linear-gradient(to bottom,transparent 0 72.17%,var(--wood) 72.17% 77.83%,var(--bench) 77.83%)}
+.bench{display:block;width:100%;height:auto;max-width:1160px;margin-inline:auto}
+
+.serv{background:var(--bench);color:var(--paper);padding-block:clamp(32px,4vw,52px) clamp(56px,8vw,100px);margin-top:-1px}
+.serv ul{list-style:none;padding:0;margin-top:34px}
+.serv li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 210px;gap:6px 36px;align-items:center;padding-block:24px;border-top:1px solid #4a4641}
+.serv li:last-child{border-bottom:1px solid #4a4641}
+.serv h3{font:700 clamp(25px,3vw,34px)/1.1 var(--text)}
+.serv li p{color:#c8c2b9}
+.serv li a{font-weight:700;color:#ff9a5c;text-underline-offset:5px;padding-block:10px;justify-self:end}
+
+.hor{background:var(--paper);padding-block:clamp(56px,8vw,100px)}
+.hor .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:36px 72px;align-items:start}
+.hor p{margin-top:18px;max-width:30em;color:var(--soft)}
+.hor .now{color:var(--ink);font-weight:700;font-size:21px}
+table{width:100%;border-collapse:collapse;font-size:clamp(18px,2vw,21px);font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid #cfcac0;font-weight:500}
+td{text-align:right;font-weight:700}
+tr.off td{color:var(--soft);font-weight:500}
+tr.hoje{background:var(--clip);color:#1d0d02}
+tr.hoje th{font-weight:700}
+tr.hoje td{color:#1d0d02}
+
+.local{padding-block:clamp(56px,8vw,100px)}
+.local .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px 72px}
+.fala{font:600 clamp(25px,3vw,36px)/1.25 var(--text);margin-top:26px;text-wrap:balance}
+.fala small{display:block;font:500 16px/1.5 var(--text);color:var(--soft);margin-top:10px}
+dl{display:grid;gap:22px;align-content:start}
+dt{font-size:16px;color:var(--soft)}
+dd{font-weight:700;font-size:21px;line-height:1.35}
+.local .alt{justify-self:start}
+
+footer{background:var(--bench);color:#c8c2b9;font-size:16px;padding-block:28px 108px}
+footer .in{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.float{position:fixed;z-index:20;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));min-height:56px;padding:0 22px 0 16px;border-radius:999px;background:var(--zap);color:#fff;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:10px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.float svg{width:28px;height:28px;fill:#fff}
+@media(max-width:760px){
+  .hor .in,.local .in,.serv li{grid-template-columns:minmax(0,1fr)}
+  .serv li a{justify-self:start}
+  .menu{justify-content:center}.menu>span{display:none}
+}
+@media(max-width:460px){.cta{width:100%}.cta .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="in menu"><span>Casa Verde, São Paulo</span><div><a href="#servicos">Serviços</a><a href="#horarios">Horários</a><a href="#endereco">Endereço</a></div></header>
+
+<main>
+<section class="hero"><div class="in">
+  <h1><small>Barbearia</small><span>El Niño</span> <span>de Oro</span></h1>
+  <p class="lead">Corte, barba e sobrancelha na Casa Verde. Chame no WhatsApp e marque a sua hora.</p>
+  <div class="cta">
+    <a class="btn go" target="_blank" rel="noopener" href="https://wa.me/5511974470824?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio">Marcar pelo WhatsApp</a>
+    <a class="btn alt" href="#horarios">Ver os horários</a>
+  </div>
+  <p class="nota"><b>Nota 5,0 no Google</b>, com 72 avaliações</p>
+</div>
+<div class="counter"><svg class="bench" viewBox="0 0 1160 230" role="img" aria-label="Bancada preta do barbeiro com duas máquinas laranja, uma máquina branca e o espanador">
+  <rect x="250" y="152" width="660" height="15" rx="4" fill="#2a2826"/>
+  <g fill="#3d3a37"><rect x="262" y="156" width="636" height="2"/><rect x="262" y="161" width="636" height="2"/></g>
+  <g transform="translate(330 104) rotate(-7)"><rect x="0" y="10" width="178" height="36" rx="16" fill="#f26a1b"/><rect x="20" y="17" width="86" height="8" rx="4" fill="#ff9a5c"/><rect x="118" y="22" width="30" height="12" rx="6" fill="#1d1b19"/><path d="M176 14h22l8 8v12l-8 8h-22z" fill="#1d1b19"/><path d="M206 20h7v16h-7z" fill="#b9b5ad"/></g>
+  <g transform="translate(424 116)"><rect x="0" y="0" width="178" height="36" rx="16" fill="#f26a1b"/><rect x="20" y="7" width="86" height="8" rx="4" fill="#ff9a5c"/><rect x="118" y="12" width="30" height="12" rx="6" fill="#1d1b19"/><path d="M176 4h22l8 8v12l-8 8h-22z" fill="#1d1b19"/><path d="M206 10h7v16h-7z" fill="#b9b5ad"/></g>
+  <g transform="translate(662 114)"><rect x="0" y="0" width="170" height="38" rx="17" fill="#f7f5f0" stroke="#a7a299" stroke-width="2"/><g stroke="#a7a299" stroke-width="3" stroke-linecap="round"><path d="M30 10v18M42 10v18M54 10v18M66 10v18"/></g><rect x="104" y="13" width="32" height="12" rx="6" fill="#1d1b19"/><path d="M168 5h20l8 8v12l-8 8h-20z" fill="#1d1b19"/><path d="M196 11h7v16h-7z" fill="#b9b5ad"/></g>
+  <g transform="translate(950 18)"><path d="M6 4Q40-8 74 4L60 78H20z" fill="#f3ead4"/><g stroke="#cdbf9d" stroke-width="2"><path d="M18 6 28 76M32 2 36 76M48 2 44 76M62 6 52 76"/></g><path d="M18 78h44l-5 16H23z" fill="#1d1b19"/><path d="M28 94h24c-2 16 12 24 12 54H16c0-30 14-38 12-54z" fill="#1d1b19"/></g>
+  <g transform="translate(96 108)"><rect x="0" y="14" width="66" height="44" rx="6" fill="#2a2826"/><rect x="10" y="0" width="46" height="16" rx="5" fill="#3d3a37"/><path d="M14 30h38" stroke="#d8a01f" stroke-width="4"/></g>
+</svg></div></section>
+
+<section class="serv" id="servicos"><div class="in">
+  <h2>O que dá para fazer</h2>
+  <ul>
+    <li><h3>Corte</h3><p>Degradê, cabelo cacheado ou comprido. Mande uma foto do corte que você quer.</p><a target="_blank" rel="noopener" href="https://wa.me/5511974470824?text=Ol%C3%A1%2C%20quero%20marcar%20um%20corte">Marcar corte</a></li>
+    <li><h3>Barba</h3><p>Desenho e acabamento, sozinha ou junto com o corte.</p><a target="_blank" rel="noopener" href="https://wa.me/5511974470824?text=Ol%C3%A1%2C%20quero%20marcar%20a%20barba">Marcar barba</a></li>
+    <li><h3>Corte infantil</h3><p>Para o pequeno também sair alinhado.</p><a target="_blank" rel="noopener" href="https://wa.me/5511974470824?text=Ol%C3%A1%2C%20quero%20marcar%20um%20corte%20infantil">Marcar corte infantil</a></li>
+    <li><h3>Sobrancelha</h3><p>Feita na mesma visita do corte.</p><a target="_blank" rel="noopener" href="https://wa.me/5511974470824?text=Ol%C3%A1%2C%20quero%20marcar%20corte%20e%20sobrancelha">Marcar sobrancelha</a></li>
+  </ul>
+</div></section>
+
+<section class="hor" id="horarios"><div class="in">
+  <div><h2>A semana na barbearia</h2>
+    <p class="now" id="agora" hidden></p>
+    <p>O horário muda conforme o dia. Na quarta dá para vir depois do trabalho, até as 20h.</p></div>
+  <table aria-label="Horário de funcionamento"><tbody id="semana">
+    <tr data-d="1"><th scope="row">Segunda</th><td>9h às 18h</td></tr>
+    <tr data-d="2"><th scope="row">Terça</th><td>12h às 17h</td></tr>
+    <tr data-d="3"><th scope="row">Quarta</th><td>9h às 20h</td></tr>
+    <tr data-d="4"><th scope="row">Quinta</th><td>12h às 17h</td></tr>
+    <tr data-d="5"><th scope="row">Sexta</th><td>9h às 18h</td></tr>
+    <tr data-d="6"><th scope="row">Sábado</th><td>9h às 17h</td></tr>
+    <tr data-d="0" class="off"><th scope="row">Domingo</th><td>Fechado</td></tr>
+  </tbody></table>
+</div></section>
+
+<section class="local" id="endereco"><div class="in">
+  <div><h2>Na Padre Antônio D'Ângelo</h2>
+    <p class="fala">“Lugar limpo, de fácil acesso e profissional”<small>Cliente, em avaliação no Google</small></p></div>
+  <dl>
+    <div><dt>Endereço</dt><dd>R. Padre Antônio D'Ângelo, 132<br>Casa Verde, São Paulo</dd></div>
+    <div><dt>WhatsApp</dt><dd>(11) 97447-0824</dd></div>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+El+Ni%C3%B1o+de+oro+R.+Padre+Ant%C3%B4nio+D%27%C3%82ngelo+132+S%C3%A3o+Paulo">Abrir no Google Maps</a>
+  </dl>
+</div></section>
+</main>
+
+<footer><div class="in"><span>Barbearia El Niño de Oro, Casa Verde, São Paulo</span><span>Site feito por Marcos Teodoro</span></div></footer>
+
+<a class="float" target="_blank" rel="noopener" href="https://wa.me/5511974470824?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio" aria-label="Marcar horário pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Marcar</a>
+
+<script>
+(function(){
+  try{
+    var H={1:[9,18],2:[12,17],3:[9,20],4:[12,17],5:[9,18],6:[9,17]};
+    var sp=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}));
+    var d=sp.getDay(),h=sp.getHours()+sp.getMinutes()/60,f=H[d];
+    var tr=document.querySelector('#semana tr[data-d="'+d+'"]');
+    if(tr)tr.classList.add("hoje");
+    var el=document.getElementById("agora");
+    el.textContent=f&&h>=f[0]&&h<f[1]?"Aberto agora, até as "+f[1]+"h":f&&h<f[0]?"Hoje abre às "+f[0]+"h":"Fechado agora. Deixe a mensagem no WhatsApp";
+    el.hidden=false;
+  }catch(e){}
+})();
+</script>
+<script>
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

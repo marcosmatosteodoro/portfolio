@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>ASB Acessórios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: faixas de fachada — azul royal com listras amarelas, como a loja na Serra de São Domingos */
+:root{
+  --azul:#1d2fb5; --azul-escuro:#12207e; --amarelo:#ffe014; --laranja:#f5a400;
+  --papel:#f4f6ff; --tinta:#0c1440; --suave:#4a5384; --branco:#ffffff; --verde:#1fa855;
+  --display:"Archivo Black","Arial Black",Impact,sans-serif;
+  --texto:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--papel);color:var(--tinta);font-family:var(--texto);font-size:16px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--azul-escuro)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+
+/* topo */
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--azul-escuro);color:var(--branco);border-bottom:4px solid var(--amarelo)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca svg{width:34px;height:34px;flex:none}
+.marca b{font-family:var(--display);font-size:26px;letter-spacing:.02em}
+.marca small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.8;line-height:1.2}
+.menu{display:flex;gap:20px;font-weight:600;font-size:14px}
+.menu a{text-decoration:none;opacity:.9}
+.menu a:hover{opacity:1;color:var(--amarelo)}
+@media (max-width:640px){.menu{display:none}}
+
+/* hero */
+.hero{background:var(--azul);color:var(--branco);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:18px;background:repeating-linear-gradient(90deg,var(--laranja) 0 40px,var(--amarelo) 40px 80px)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding-block:56px 72px}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 56px}}
+.selo{display:inline-flex;align-items:center;gap:8px;background:var(--amarelo);color:var(--azul-escuro);font-weight:700;font-size:13px;padding:6px 12px;border-radius:4px;text-transform:uppercase;letter-spacing:.06em}
+.hero h1{font-size:clamp(38px,6.4vw,68px);margin-block:16px 16px;text-transform:uppercase}
+.hero h1 span{color:var(--amarelo)}
+.hero p.sub{font-size:18px;max-width:34ch;opacity:.95}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:6px;font-size:16px}
+.btn-amarelo{background:var(--amarelo);color:var(--azul-escuro)}
+.btn-amarelo:hover{background:var(--branco)}
+.btn-linha{border:2px solid var(--branco);color:var(--branco)}
+.btn-linha:hover{background:var(--branco);color:var(--azul)}
+.nota{display:flex;align-items:center;gap:8px;margin-top:22px;font-size:15px}
+.nota strong{font-size:20px;font-variant-numeric:tabular-nums}
+.estrelas{color:var(--amarelo);letter-spacing:2px}
+
+/* vitrine do hero: post "desejo do dia" */
+.post{background:var(--amarelo);color:var(--azul-escuro);border-radius:14px;padding:22px;transform:rotate(2deg);box-shadow:0 18px 40px rgba(6,12,60,.35);max-width:340px;justify-self:center;width:100%}
+.post .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.post h3{font-size:40px;text-transform:uppercase;margin-top:4px}
+.post .fones{display:flex;gap:12px;justify-content:center;margin-top:18px}
+.fone{width:74px;height:146px;border-radius:16px;background:var(--azul);border:4px solid var(--azul-escuro);position:relative}
+.fone::before{content:"";position:absolute;top:8px;left:8px;width:24px;height:24px;border-radius:8px;background:var(--azul-escuro)}
+.fone:nth-child(2){background:#c3b6ff;transform:translateY(-10px)}
+.fone:nth-child(3){background:#9fd8c6}
+.post .rodape{display:flex;justify-content:space-between;align-items:end;margin-top:16px;font-weight:700}
+.post .rodape span{font-family:var(--display);font-size:22px}
+
+/* secoes */
+section{padding-block:64px}
+.titulo{display:flex;flex-direction:column;gap:8px;margin-bottom:32px}
+.titulo .olho{font-size:13px;font-weight:700;color:var(--azul);letter-spacing:.12em;text-transform:uppercase}
+.titulo h2{font-size:clamp(30px,4.4vw,44px);text-transform:uppercase;color:var(--azul-escuro)}
+.titulo p{color:var(--suave);max-width:60ch}
+
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:860px){.grade{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.grade{grid-template-columns:1fr}}
+.servico{background:var(--branco);border-radius:10px;padding:22px;border-top:5px solid var(--azul);display:flex;flex-direction:column;gap:8px;min-width:0}
+.servico h3{font-family:var(--texto);font-weight:700;font-size:18px;color:var(--azul-escuro)}
+.servico p{color:var(--suave);font-size:15px}
+.servico .ic{width:40px;height:40px;border-radius:8px;background:var(--papel);display:grid;place-items:center;color:var(--azul)}
+
+.faixa-aviso{background:var(--azul-escuro);color:var(--branco);border-radius:10px;padding:20px 22px;margin-top:20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.faixa-aviso p{max-width:58ch}
+.faixa-aviso b{color:var(--amarelo)}
+
+/* produtos */
+.produtos{background:var(--azul);color:var(--branco)}
+.produtos .titulo .olho{color:var(--amarelo)}
+.produtos .titulo h2{color:var(--branco)}
+.produtos .titulo p{color:#d6dcff}
+.prod{background:var(--amarelo);color:var(--azul-escuro);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.prod .tag{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.prod h3{font-size:24px;text-transform:uppercase}
+.prod p{font-size:14px}
+
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}
+@media (max-width:860px){.passos{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.passos{grid-template-columns:1fr}}
+.passo{counter-increment:p;display:flex;flex-direction:column;gap:8px;min-width:0}
+.passo::before{content:counter(p);font-family:var(--display);font-size:22px;width:44px;height:44px;border-radius:50%;background:var(--amarelo);color:var(--azul-escuro);display:grid;place-items:center}
+.passo h3{font-family:var(--texto);font-weight:700;font-size:17px}
+.passo p{color:var(--suave);font-size:15px}
+
+/* onde */
+.onde .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:760px){.onde .wrap{grid-template-columns:1fr}}
+.cartao{background:var(--branco);border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.cartao h3{font-family:var(--texto);font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--azul)}
+.linha{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #e3e7fb;padding-bottom:10px;font-variant-numeric:tabular-nums}
+.linha:last-child{border-bottom:0;padding-bottom:0}
+.linha span:first-child{color:var(--suave)}
+.endereco{font-size:18px;font-weight:600}
+.mini{font-size:14px;color:var(--suave)}
+
+footer{background:var(--azul-escuro);color:#cdd3ff;font-size:13px}
+footer .wrap{padding-block:24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* botao flutuante */
+.zap{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20;width:60px;height:60px;border-radius:50%;background:var(--verde);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.zap svg{width:32px;height:32px}
+.zap:hover{transform:scale(1.06)}
+@media (prefers-reduced-motion:reduce){.zap:hover{transform:none}}
+/* base do documento (o rascunho contava com o reset do wrapper) */
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="ASB Acessórios, início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="10" y="3" width="20" height="34" rx="4" fill="#ffe014"/><rect x="13" y="8" width="14" height="22" rx="1.5" fill="#12207e"/><circle cx="20" cy="33.5" r="1.6" fill="#12207e"/></svg>
+      <span><b>ASB</b><small>Assistência técnica de celular</small></span>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#servicos">Conserto</a>
+      <a href="#produtos">Acessórios</a>
+      <a href="#onde">Onde estamos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" style="padding-block:0">
+    <div class="wrap">
+      <div>
+        <span class="selo">Vila Carmosina · Itaquera</span>
+        <h1>Seu celular <span>em boas mãos</span> aqui em Itaquera</h1>
+        <p class="sub">Conserto de celular e acessórios na Rua Serra de São Domingos. Chama no WhatsApp, conta o que aconteceu e traz o aparelho.</p>
+        <div class="acoes">
+          <a class="btn btn-amarelo" href="https://wa.me/5511940218401" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <a class="btn btn-linha" href="#servicos">Ver os consertos</a>
+        </div>
+        <div class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><strong>4,8</strong><span>no Google · 62 avaliações</span></div>
+      </div>
+      <div class="post" aria-hidden="true">
+        <div class="tag">Desejo do dia</div>
+        <h3>Case Apple</h3>
+        <div class="fones"><div class="fone"></div><div class="fone"></div><div class="fone"></div></div>
+        <div class="rodape"><small>Pronta entrega na loja</small><span>ASB</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="olho">Assistência técnica</span>
+        <h2>O que a gente conserta</h2>
+        <p>Os consertos mais procurados. Para o seu modelo, manda uma mensagem que a gente passa o orçamento.</p>
+      </div>
+      <div class="grade">
+        <div class="servico"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 7l6 6M15 7l-3 3"/></svg></div><h3>Tela quebrada</h3><p>Troca de tela e de vidro, com o aparelho testado antes de voltar para você.</p></div>
+        <div class="servico"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4M7 10v4M11 10v4"/></svg></div><h3>Bateria</h3><p>Celular descarregando rápido ou desligando sozinho? Troca de bateria.</p></div>
+        <div class="servico"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0z"/><path d="M12 17v4"/></svg></div><h3>Conector de carga</h3><p>Não carrega, carrega só em certa posição ou o cabo fica frouxo.</p></div>
+        <div class="servico"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v10"/><path d="M6.3 6.3a8 8 0 1 0 11.4 0"/></svg></div><h3>Não liga</h3><p>Aparelho apagado, travado no logo ou reiniciando: a gente avalia.</p></div>
+        <div class="servico"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></div><h3>Som e microfone</h3><p>Alto-falante baixo, microfone mudo ou a pessoa não te escuta na ligação.</p></div>
+        <div class="servico"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l2-3h4l2 3"/></svg></div><h3>Câmera</h3><p>Foto embaçada, câmera preta ou que não abre.</p></div>
+      </div>
+      <div class="faixa-aviso">
+        <p><b>Deixou o aparelho para conserto?</b> Manda seu nome pelo WhatsApp que a gente te diz como ele está.</p>
+        <a class="btn btn-amarelo" href="https://wa.me/5511940218401" target="_blank" rel="noopener">Perguntar do meu aparelho</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" class="produtos">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="olho">Na loja</span>
+        <h2>Acessórios</h2>
+        <p>O que sai toda semana nos posts da ASB. Pergunta pelo seu modelo antes de vir.</p>
+      </div>
+      <div class="grade">
+        <div class="prod"><span class="tag">Desejo do dia</span><h3>Case Apple</h3><p>Capinhas para iPhone, em várias cores.</p></div>
+        <div class="prod"><span class="tag">Lançamento</span><h3>Relógio smart</h3><p>Smartwatch FT10 e outros modelos.</p></div>
+        <div class="prod"><span class="tag">Pensando em gravar?</span><h3>Suporte</h3><p>Suportes para celular, para gravar e para o carro.</p></div>
+        <div class="prod"><span class="tag">Para o dia a dia</span><h3>Pen drive</h3><p>Pen drives e cartões de memória.</p></div>
+        <div class="prod"><span class="tag">Energia</span><h3>Carregadores</h3><p>Carregadores, cabos e fontes.</p></div>
+        <div class="prod"><span class="tag">Proteção</span><h3>Películas</h3><p>Películas para a tela do seu modelo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="titulo">
+        <span class="olho">Conserto sem complicação</span>
+        <h2>Como funciona</h2>
+      </div>
+      <div class="passos">
+        <div class="passo"><h3>Manda uma mensagem</h3><p>No WhatsApp, com seu nome e o que aconteceu com o celular.</p></div>
+        <div class="passo"><h3>Traz o aparelho</h3><p>Na loja da Rua Serra de São Domingos, de segunda a sábado.</p></div>
+        <div class="passo"><h3>Recebe o orçamento</h3><p>A gente avalia e passa o valor antes de mexer em qualquer coisa.</p></div>
+        <div class="passo"><h3>Retira pronto</h3><p>Avisamos pelo WhatsApp quando o aparelho estiver pronto.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" class="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cartao">
+        <h3>Onde estamos</h3>
+        <p class="endereco">R. Serra de São Domingos, 1137<br>Vila Carmosina, São Paulo – SP<br>08290-370</p>
+        <p class="mini">Perto da E.E. Profª Maria Ferraz de Campos.</p>
+        <div class="acoes" style="margin-top:4px">
+          <a class="btn btn-amarelo" href="https://www.google.com/maps/search/?api=1&query=ASB+Acess%C3%B3rios+R.+Serra+de+S%C3%A3o+Domingos+1137+S%C3%A3o+Paulo" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+      </div>
+      <div class="cartao">
+        <h3>Horário e contato</h3>
+        <div class="linha"><span>Segunda a sexta</span><span>9h às 19h</span></div>
+        <div class="linha"><span>Sábado</span><span>9h às 15h</span></div>
+        <div class="linha"><span>WhatsApp</span><span>(11) 94021-8401</span></div>
+        <div class="linha"><span>Telefone da loja</span><span>(11) 2589-4796</span></div>
+        <div class="linha"><span>Instagram</span><span>@asbacessorios</span></div>
+        <p class="mini">Pelo WhatsApp é só mensagem: não atendemos ligação por lá.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>ASB Acessórios · Assistência técnica de celular · Itaquera, São Paulo</span>
+    <span>Prévia feita por Marcos Teodoro · marcosmatosteodoro.dev</span>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5511940218401" target="_blank" rel="noopener" aria-label="Chamar a ASB no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+<script>
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

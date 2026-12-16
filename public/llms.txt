@@ -1,7 +1,7 @@
 # Marcos Paulo Matos Teodoro — Senior Full-Stack Software Engineer / Engenheiro de Software Full-Stack Sênior
 
-> Desenvolvedor full-stack sênior e ex-Tech Lead, remoto a partir do Brasil (UTC−3), especialista em Node.js, TypeScript, React, Next.js e PostgreSQL, com experiência em desenvolvimento com IA (Claude Code, agentes de IA, MCP, LLMs). Disponível para trabalho remoto internacional.
 > Senior full-stack developer and former Tech Lead, working remotely from Brazil (UTC−3), specializing in Node.js, TypeScript, React, Next.js and PostgreSQL, with hands-on experience in AI-driven development (Claude Code, AI agents, MCP, LLMs). Open to international remote roles.
+> Desenvolvedor full-stack sênior e ex-Tech Lead, remoto a partir do Brasil (UTC−3), especialista em Node.js, TypeScript, React, Next.js e PostgreSQL, com experiência em desenvolvimento com IA (Claude Code, agentes de IA, MCP, LLMs). Disponível para trabalho remoto internacional.
 
 - Website / Site: https://marcosmatosteodoro.dev
 - LinkedIn: https://www.linkedin.com/in/marcosmatosteodoro/

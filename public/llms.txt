@@ -1,12 +1,53 @@
-# Marcos Paulo Matos Teodoro — Engenheiro de Software Full-Stack Sênior / Ingeniero de Software Full-Stack Senior
+# Marcos Paulo Matos Teodoro — Senior Full-Stack Software Engineer / Engenheiro de Software Full-Stack Sênior
 
 > Desenvolvedor full-stack sênior e ex-Tech Lead, remoto a partir do Brasil (UTC−3), especialista em Node.js, TypeScript, React, Next.js e PostgreSQL, com experiência em desenvolvimento com IA (Claude Code, agentes de IA, MCP, LLMs). Disponível para trabalho remoto internacional.
-> Desarrollador full-stack senior y ex Tech Lead, remoto desde Brasil (UTC−3), especialista en Node.js, TypeScript, React, Next.js y PostgreSQL, con experiencia en desarrollo con IA (Claude Code, agentes de IA, MCP, LLMs). Disponible para trabajo remoto internacional.
+> Senior full-stack developer and former Tech Lead, working remotely from Brazil (UTC−3), specializing in Node.js, TypeScript, React, Next.js and PostgreSQL, with hands-on experience in AI-driven development (Claude Code, AI agents, MCP, LLMs). Open to international remote roles.
 
-- Site / Sitio: https://marcosmatosteodoro.dev
+- Website / Site: https://marcosmatosteodoro.dev
 - LinkedIn: https://www.linkedin.com/in/marcosmatosteodoro/
 - GitHub: https://github.com/marcosmatosteodoro
 - E-mail: marcosmatosteodoro@gmail.com
+
+## English
+
+### About
+
+Marcos Paulo Matos Teodoro is a Senior Full-Stack Software Engineer with 4+ years shipping production software, including about 3 years working remotely for a US company. As Tech Lead, he led 15 people across front-end, back-end, mobile, QA and 3D teams and owned the full cycle, from architecture to deployment. He is based in Brazil, works 100% remote in UTC−3 (overlaps well with US and Canada business hours) and speaks professional English (B2) and native Portuguese.
+
+He builds web and AI-powered products end to end, from database to UI. He keeps things simple: clean architecture, clean code (SOLID, Clean Code), automated testing (TDD) and code that's easy to change.
+
+### Open to
+
+Senior Full-Stack Developer, Senior Software Engineer, Senior Node.js Developer, Senior React Developer, TypeScript Developer, Node.js Back-end Engineer, React/Next.js Front-end Engineer, Applied AI Engineer, Tech Lead. Remote roles with companies in the US, Canada, Europe and LATAM, as a contractor or full-time employee.
+
+### Experience
+
+- **Auto Avaliar (2025 – present), Senior Full-Stack Developer:** business-critical systems for Brazil's leading B2B automotive platform, in a high-scale environment across multiple squads. Node.js, TypeScript, React and PHP, APIs and integrations. Drives development through AI agent orchestration (Claude Code, Spec-Driven Development) with automated code review, security and QA gates: 90+ specs and 900+ tasks delivered this way. Lead maintainer of the team's shared AI workspace (guidelines, Playwright, Jira integration).
+- **MetaOriginal (2022 – 2025), Full-Stack Developer & Tech Lead, remote for a Miami, FL (US) company:** promoted to Tech Lead within a year. Real-time meeting platform with 4K 3D streaming (Node.js, TypeScript, React, Next.js, WebSockets, WebRTC, PubNub, OAuth). Ruby on Rails, Hotwire, Flutter, Electron, Firebase. Set engineering standards: tests on 100% of projects, CI/CD with GitHub Actions, GitFlow and code reviews.
+- **EWIGE (2022 – 2023), Full-Stack PHP Developer:** e-learning platforms (Moodle) for FGV, Universidade Metodista and the São Paulo Military Police; Laravel, React and Next.js; ETL and terabyte-scale reporting on MySQL, SQL Server, PostgreSQL and MariaDB; facial recognition with Azure Cognitive Services.
+
+### Skills
+
+- **Core stack:** Node.js, TypeScript, JavaScript, React, Next.js, PostgreSQL, Ruby on Rails, PHP, Laravel, Docker.
+- **AI & LLMs:** Claude Code, AI agents, multi-agent workflows, Spec-Driven Development, OpenAI API, Claude API (tool use), MCP (Model Context Protocol), LLM integration in products.
+- **Back-end & APIs:** Express, NestJS, Prisma, TypeORM, REST APIs, OAuth, JWT, WebSockets, WebRTC, Python.
+- **Front-end & mobile:** Redux Toolkit, Zustand, Tailwind CSS, SASS, Vue.js, PWA, Flutter, Electron.
+- **Databases:** PostgreSQL, MySQL, SQL Server, MariaDB, SQLite, Oracle, Firebase.
+- **DevOps & cloud:** GitHub Actions, CI/CD, Vercel, DigitalOcean, Linux.
+- **Testing & practices:** Jest, Vitest, RSpec, PHPUnit, Playwright, TDD, E2E testing, SOLID, Design Patterns, Clean Architecture, Scrum.
+
+### Projects
+
+- **Life Manager:** AI-powered full-stack personal dashboard (PWA) for health, English study, finances, habits and job hunting. Next.js, React, NestJS, TypeORM, PostgreSQL, OpenAI.
+- **Diário de Classe:** management system for a language school that generates the class schedule from student contracts and tracks attendance, absences and make-up classes. JWT auth, role-based access control, internationalization.
+- **Mnemônicos:** tool for producing study material for public-service exams, with PDF export and a spaced-repetition protocol. Next.js, RTK Query, Express, Prisma.
+- **Carnes & Cia:** sales-forecasting PWA with an AI chat (Claude, tool use) that answers questions about the numbers. Security: Argon2id, parameterized SQL, Zod validation.
+- **3D Real Estate Immersion platform (MetaOriginal):** orchestration of web, mobile, a real-time 3D server (WebSocket and WebRTC) and presentation apps, as Tech Lead.
+- **Argos:** TypeScript MCP server that gives an AI assistant long-term memory (in development).
+
+### Education
+
+B.Sc. in Software Engineering (UNOPAR, expected 2027). Scrum Fundamentals Certified (SFC).
 
 ## Português
 
@@ -48,44 +89,3 @@ Desenvolvedor Full-Stack Sênior, Engenheiro de Software Sênior, Desenvolvedor 
 ### Formação
 
 Bacharelado em Engenharia de Software (UNOPAR, previsão 2027). Certificação Scrum Fundamentals Certified (SFC).
-
-## Español
-
-### Quién es
-
-Marcos Paulo Matos Teodoro es ingeniero de software full-stack senior, con más de 4 años entregando software en producción, de los cuales cerca de 3 años trabajando en remoto para una empresa de Estados Unidos. Fue Tech Lead y lideró a 15 personas en equipos de front-end, back-end, mobile, QA y 3D, responsable del ciclo completo, desde la arquitectura hasta el despliegue. Vive en Brasil, trabaja 100% en remoto en la zona horaria UTC−3 (compatible con Estados Unidos, Canadá y Latinoamérica) y habla inglés a nivel profesional (B2) y portugués nativo.
-
-Construye productos web y productos con inteligencia artificial de punta a punta, de la base de datos a la interfaz. Prefiere soluciones simples: arquitectura limpia, código limpio (SOLID, Clean Code), pruebas automatizadas (TDD) y código fácil de cambiar.
-
-### Para qué puestos
-
-Desarrollador Full-Stack Senior, Ingeniero de Software Senior, Desarrollador Node.js Senior, Desarrollador React Senior, Desarrollador TypeScript, Desarrollador Back-end Node.js, Desarrollador Front-end React/Next.js, Ingeniero de IA aplicada (AI Engineer), Tech Lead. Trabajo remoto para empresas de Estados Unidos, Canadá, Europa y Latinoamérica (LATAM), como contratista o empleado.
-
-### Experiencia
-
-- **Auto Avaliar (2025 – actualidad), Desarrollador Full-Stack Senior:** sistemas críticos de la principal plataforma B2B del mercado automotriz brasileño, en un entorno de alta escala con varios equipos. Node.js, TypeScript, React y PHP, APIs e integraciones. Dirige el desarrollo con orquestación de agentes de IA (Claude Code, Spec-Driven Development) con code review, seguridad y QA automatizados: más de 90 especificaciones y 900 tareas entregadas en ese flujo. Principal mantenedor del espacio de trabajo de IA del equipo (guías, Playwright, integración con Jira).
-- **MetaOriginal (2022 – 2025), Desarrollador Full-Stack y Tech Lead, en remoto para una empresa de Miami (EE. UU.):** ascendido a Tech Lead en un año. Plataforma de reuniones en tiempo real con streaming 3D en 4K (Node.js, TypeScript, React, Next.js, WebSockets, WebRTC, PubNub, OAuth). Ruby on Rails, Hotwire, Flutter, Electron, Firebase. Definió los estándares de ingeniería: pruebas en el 100% de los proyectos, CI/CD con GitHub Actions, GitFlow y code review.
-- **EWIGE (2022 – 2023), Desarrollador Full-Stack PHP:** plataformas de educación a distancia (Moodle) para FGV, Universidade Metodista y la Policía Militar de São Paulo; Laravel, React y Next.js; ETL e informes a escala de terabytes con MySQL, SQL Server, PostgreSQL y MariaDB; reconocimiento facial con Azure Cognitive Services.
-
-### Tecnologías
-
-- **Stack principal:** Node.js, TypeScript, JavaScript, React, Next.js, PostgreSQL, Ruby on Rails, PHP, Laravel, Docker.
-- **IA y LLMs:** Claude Code, agentes de IA, multiagentes, Spec-Driven Development, OpenAI API, Claude API (tool use), MCP (Model Context Protocol), integración de LLMs en productos.
-- **Back-end y APIs:** Express, NestJS, Prisma, TypeORM, APIs REST, OAuth, JWT, WebSockets, WebRTC, Python.
-- **Front-end y mobile:** Redux Toolkit, Zustand, Tailwind CSS, SASS, Vue.js, PWA, Flutter, Electron.
-- **Bases de datos:** PostgreSQL, MySQL, SQL Server, MariaDB, SQLite, Oracle, Firebase.
-- **DevOps y nube:** GitHub Actions, CI/CD, Vercel, DigitalOcean, Linux.
-- **Pruebas y prácticas:** Jest, Vitest, RSpec, PHPUnit, Playwright, TDD, pruebas E2E, SOLID, Design Patterns, Clean Architecture, Scrum.
-
-### Proyectos
-
-- **Life Manager:** panel personal full-stack (PWA) con IA para salud, estudio de inglés, finanzas, hábitos y búsqueda de empleo. Next.js, React, NestJS, TypeORM, PostgreSQL, OpenAI.
-- **Diário de Classe:** sistema de gestión para una escuela de idiomas que genera el calendario de clases a partir de los contratos y controla asistencia, faltas y reposiciones. Autenticación JWT, control de acceso por roles, internacionalización.
-- **Mnemônicos:** herramienta para producir material de estudio para oposiciones (concursos públicos), con exportación a PDF y protocolo de repaso espaciado. Next.js, RTK Query, Express, Prisma.
-- **Carnes & Cia:** PWA de previsión de ventas con chat de IA (Claude, tool use) que responde preguntas sobre los números. Seguridad: Argon2id, SQL parametrizado, validación con Zod.
-- **Plataforma de inmersión 3D para bienes raíces (MetaOriginal):** orquestación de web, mobile, servidor 3D en tiempo real (WebSocket y WebRTC) y apps de presentación, como Tech Lead.
-- **Argos:** servidor MCP en TypeScript que da memoria a largo plazo a un asistente de IA (en desarrollo).
-
-### Formación
-
-Licenciatura en Ingeniería de Software (UNOPAR, finalización prevista en 2027). Certificación Scrum Fundamentals Certified (SFC).
